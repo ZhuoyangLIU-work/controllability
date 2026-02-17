@@ -1,0 +1,955 @@
+2026-02-17T05:00:07 - 0 - levanter.tracker.wandb - wandb.py:322 - INFO :: Setting wandb code_dir to /yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin
+2026-02-17T05:00:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train -/7630 rate:- remaining:? elapsed:00:00 postfix:-
+2026-02-17T05:00:11 - 0 - levanter.checkpoint - checkpoint.py:567 - WARNING :: No checkpoints found in /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints
+2026-02-17T05:00:13 - 0 - levanter.main.train_lm - train_lm.py:127 - INFO :: Overriding data seed with 1
+2026-02-17T05:00:13 - 0 - levanter.main.train_lm - train_lm.py:149 - INFO :: Training with sequence length 4096 (model supports 8192).
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/subcache/fineweb-edu-10B-ac65f6/train
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/subcache/fineweb-edu-10B-ac65f6/train/shard_ledger.json
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:13 - 0 - levanter.data.text - datasets.py:781 - WARNING :: No source for fineweb-edu-10B in validation split and no cache at /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/subcache/fineweb-edu-10B-ac65f6/validation, skipping
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/4chan-9017f1/validation
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/4chan-9017f1/validation/shard_ledger.json
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/c4_100_domains-6e382b/validation
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/c4_100_domains-6e382b/validation/shard_ledger.json
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/c4_en-c2eba6/validation
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/c4_en-c2eba6/validation/shard_ledger.json
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma-v1_5-124514/validation
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma-v1_5-124514/validation/shard_ledger.json
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma_100_programing_languages-ec92d1/validation
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma_100_programing_languages-ec92d1/validation/shard_ledger.json
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma_100_subreddits-a2cfe9/validation
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma_100_subreddits-a2cfe9/validation/shard_ledger.json
+2026-02-17T05:00:13 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/falcon-refinedweb-7d6450/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/falcon-refinedweb-7d6450/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/gab-3ddd92/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/gab-3ddd92/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/m2d2_s2orc_unsplit-d210f8/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/m2d2_s2orc_unsplit-d210f8/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/m2d2_wikipedia_unsplit-894276/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/m2d2_wikipedia_unsplit-894276/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/manosphere_meta_sep-1dbbe4/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/manosphere_meta_sep-1dbbe4/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/mc4-3e534c/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/mc4-3e534c/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/ptb-08deb4/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/ptb-08deb4/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/redpajama-8fdb06/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/redpajama-8fdb06/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/twitterAAE_HELM_fixed-8cb5df/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/twitterAAE_HELM_fixed-8cb5df/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/wikitext_103-3bfdbd/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/wikitext_103-3bfdbd/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/wikipedia_english-9a5ab7/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/wikipedia_english-9a5ab7/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/github_python-1a3745/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/github_python-1a3745/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/github_cpp-dd055b/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/github_cpp-dd055b/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/bbc_news-0c2083/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/bbc_news-0c2083/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/arxiv_physics-673b65/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/arxiv_physics-673b65/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/arxiv_computer_science-7cc518/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/arxiv_computer_science-7cc518/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/ao3_english-b7fe3a/validation
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/ao3_english-b7fe3a/validation/shard_ledger.json
+2026-02-17T05:00:14 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-17T05:00:19 - 0 - levanter.main.train_lm - train_lm.py:199 - INFO :: No checkpoint found. Starting from scratch.
+2026-02-17T05:00:27 - 0 - levanter.eval_harness - eval_harness.py:1083 - INFO :: Loading tasks...
+2026-02-17T05:00:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/14 rate:- remaining:? elapsed:00:00 postfix:-
+2026-02-17T05:00:46 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:46 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:47 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:47 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:48 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: arc_challenge] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:48 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: arc_challenge] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:48 - 0 - lm_eval.api.task - task.py:847 - WARNING :: [Task: boolq] metric acc is defined, but aggregation is not. using default aggregation=mean
+2026-02-17T05:00:48 - 0 - lm_eval.api.task - task.py:859 - WARNING :: [Task: boolq] metric acc is defined, but higher_is_better is not. using default higher_is_better=True
+2026-02-17T05:00:50 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: boolq] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:50 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: boolq] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:52 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: commonsense_qa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:52 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: commonsense_qa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:53 - 0 - lm_eval.api.task - task.py:847 - WARNING :: [Task: copa] metric acc is defined, but aggregation is not. using default aggregation=mean
+2026-02-17T05:00:53 - 0 - lm_eval.api.task - task.py:859 - WARNING :: [Task: copa] metric acc is defined, but higher_is_better is not. using default higher_is_better=True
+2026-02-17T05:00:59 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: hellaswag] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:00:59 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: hellaswag] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:01:07 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: piqa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:01:07 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: piqa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-17T05:02:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 14.0it/14.0it rate:16.8s/it remaining:00:00 elapsed:01:17 postfix:-
+2026-02-17T05:02:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 14.0it/14.0it rate:16.8s/it remaining:00:00 elapsed:01:17 postfix:-
+2026-02-17T05:02:02 - 0 - levanter.eval_harness - eval_harness.py:1107 - INFO :: Loaded 14 tasks
+2026-02-17T05:02:05 - 0 - levanter.data.loader - loader.py:267 - INFO :: Prefetch wasn't fast enough: 2.049.
+2026-02-17T05:02:05 - 0 - experiments.speedrun.custom_mixtral - custom_mixtral.py:51 - INFO :: LIBTPU_INIT_ARGS (worker): <unset>
+2026-02-17T05:03:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 1.00it/7.63kit rate:214.5s/it remaining:454:36:29 elapsed:03:34 postfix:-
+2026-02-17T05:03:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval -/4018 rate:- remaining:? elapsed:00:00 postfix:-
+2026-02-17T05:04:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 264it/4.02kit rate:5.3it/s remaining:11:52 elapsed:01:00 postfix:-
+2026-02-17T05:05:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 576it/4.02kit rate:5.2it/s remaining:10:59 elapsed:02:00 postfix:-
+2026-02-17T05:06:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 892it/4.02kit rate:5.2it/s remaining:09:57 elapsed:03:00 postfix:-
+2026-02-17T05:07:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 1.22kit/4.02kit rate:5.3it/s remaining:08:52 elapsed:04:00 postfix:-
+2026-02-17T05:08:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 1.53kit/4.02kit rate:5.3it/s remaining:07:44 elapsed:05:00 postfix:-
+2026-02-17T05:09:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 1.85kit/4.02kit rate:5.3it/s remaining:06:48 elapsed:06:00 postfix:-
+2026-02-17T05:10:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 2.17kit/4.02kit rate:5.3it/s remaining:05:51 elapsed:07:00 postfix:-
+2026-02-17T05:11:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 2.48kit/4.02kit rate:5.2it/s remaining:04:52 elapsed:08:00 postfix:-
+2026-02-17T05:12:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 2.80kit/4.02kit rate:5.7it/s remaining:03:33 elapsed:09:01 postfix:-
+2026-02-17T05:13:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 3.13kit/4.02kit rate:5.3it/s remaining:02:48 elapsed:10:01 postfix:-
+2026-02-17T05:14:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 3.44kit/4.02kit rate:5.2it/s remaining:01:49 elapsed:11:01 postfix:-
+2026-02-17T05:15:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 3.77kit/4.02kit rate:5.2it/s remaining:00:48 elapsed:12:01 postfix:-
+2026-02-17T05:16:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 4.02kit/4.02kit rate:5.4it/s remaining:00:00 elapsed:12:48 postfix:-
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:257 - INFO :: eval loss: 12.354
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:269 - INFO :: paloma macro loss: 12.339
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:269 - INFO :: uncheatable_eval macro loss: 12.328
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:278 - INFO :: paloma micro loss: 12.339
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:278 - INFO :: uncheatable_eval micro loss: 12.328
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/4chan loss: 12.307
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/c4_100_domains loss: 12.310
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/c4_en loss: 12.316
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/dolma-v1_5 loss: 12.342
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/dolma_100_programing_languages loss: 12.339
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/dolma_100_subreddits loss: 12.322
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/falcon-refinedweb loss: 12.311
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/gab loss: 12.335
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/m2d2_s2orc_unsplit loss: 12.420
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/m2d2_wikipedia_unsplit loss: 12.386
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/manosphere_meta_sep loss: 12.320
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/mc4 loss: 12.323
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/ptb loss: 12.339
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/redpajama loss: 12.322
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/twitterAAE_HELM_fixed loss: 12.356
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/wikitext_103 loss: 12.371
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/wikipedia_english loss: 12.321
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/github_python loss: 12.291
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/github_cpp loss: 12.340
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/bbc_news loss: 12.298
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/arxiv_physics loss: 12.347
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/arxiv_computer_science loss: 12.344
+2026-02-17T05:16:34 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/ao3_english loss: 12.353
+2026-02-17T05:17:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 2.00it/7.63kit rate:589.0s/it remaining:1247:58:53 elapsed:17:45 postfix:loss=12.3
+2026-02-17T05:17:57 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 1.
+2026-02-17T05:17:57 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 1 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-1
+2026-02-17T05:17:57 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-1 for step 1
+2026-02-17T05:17:57 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T05:17:57 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T05:18:00 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T05:18:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T05:18:05 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-1 for step 1
+2026-02-17T05:18:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T05:19:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 3.00it/7.63kit rate:351.8s/it remaining:745:19:17 elapsed:18:55 postfix:loss=12.3
+2026-02-17T05:20:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 4.00it/7.63kit rate:239.1s/it remaining:506:29:48 elapsed:20:01 postfix:loss=12.3
+2026-02-17T05:21:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.00it/7.63kit rate:176.8s/it remaining:374:27:25 elapsed:21:07 postfix:loss=12.2
+2026-02-17T05:22:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.00it/7.63kit rate:139.3s/it remaining:294:56:54 elapsed:22:14 postfix:loss=12
+2026-02-17T05:23:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.00it/7.63kit rate:115.4s/it remaining:244:25:37 elapsed:23:20 postfix:loss=11.9
+2026-02-17T05:24:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.00it/7.63kit rate:99.8s/it remaining:211:18:50 elapsed:24:26 postfix:loss=11.7
+2026-02-17T05:25:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.00it/7.63kit rate:89.3s/it remaining:189:08:19 elapsed:25:33 postfix:loss=11.5
+2026-02-17T05:26:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.0it/7.63kit rate:82.2s/it remaining:174:05:01 elapsed:26:39 postfix:loss=11.3
+2026-02-17T05:27:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 11.0it/7.63kit rate:77.4s/it remaining:163:47:18 elapsed:27:46 postfix:loss=11.2
+2026-02-17T05:29:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 12.0it/7.63kit rate:74.0s/it remaining:156:41:49 elapsed:28:52 postfix:loss=11
+2026-02-17T05:29:04 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 11.
+2026-02-17T05:29:04 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 11 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-11
+2026-02-17T05:29:04 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-11 for step 11
+2026-02-17T05:29:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T05:29:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T05:29:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T05:29:07 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T05:29:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T05:29:11 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-11 for step 11
+2026-02-17T05:29:11 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-1 after saving new checkpoint.
+2026-02-17T05:29:11 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-1
+2026-02-17T05:29:11 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-1
+2026-02-17T05:29:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T05:29:11 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-1 in 0.02 seconds
+2026-02-17T05:30:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 13.0it/7.63kit rate:72.7s/it remaining:153:47:18 elapsed:30:01 postfix:loss=10.9
+2026-02-17T05:31:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 14.0it/7.63kit rate:70.8s/it remaining:149:42:02 elapsed:31:08 postfix:loss=10.7
+2026-02-17T05:32:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 15.0it/7.63kit rate:69.4s/it remaining:146:53:28 elapsed:32:14 postfix:loss=10.6
+2026-02-17T05:33:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 16.0it/7.63kit rate:68.5s/it remaining:144:55:04 elapsed:33:21 postfix:loss=10.5
+2026-02-17T05:34:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 17.0it/7.63kit rate:67.9s/it remaining:143:31:59 elapsed:34:27 postfix:loss=10.4
+2026-02-17T05:35:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 18.0it/7.63kit rate:67.4s/it remaining:142:33:09 elapsed:35:33 postfix:loss=10.3
+2026-02-17T05:36:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 19.0it/7.63kit rate:67.1s/it remaining:141:52:30 elapsed:36:40 postfix:loss=10.2
+2026-02-17T05:37:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 20.0it/7.63kit rate:66.9s/it remaining:141:24:21 elapsed:37:46 postfix:loss=10.1
+2026-02-17T05:39:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 21.0it/7.63kit rate:66.8s/it remaining:141:05:08 elapsed:38:52 postfix:loss=10.1
+2026-02-17T05:40:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 22.0it/7.63kit rate:66.6s/it remaining:140:50:33 elapsed:39:59 postfix:loss=10
+2026-02-17T05:40:11 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 21.
+2026-02-17T05:40:11 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 21 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-21
+2026-02-17T05:40:11 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-21 for step 21
+2026-02-17T05:40:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T05:40:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T05:40:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T05:40:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T05:40:14 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T05:40:14 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-21 for step 21
+2026-02-17T05:40:14 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-11 after saving new checkpoint.
+2026-02-17T05:40:14 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-11
+2026-02-17T05:40:14 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-11
+2026-02-17T05:40:14 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T05:40:14 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-11 in 0.02 seconds
+2026-02-17T05:41:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 23.0it/7.63kit rate:66.7s/it remaining:140:50:37 elapsed:41:06 postfix:loss=9.96
+2026-02-17T05:42:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 24.0it/7.63kit rate:66.6s/it remaining:140:38:58 elapsed:42:12 postfix:loss=9.86
+2026-02-17T05:43:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 25.0it/7.63kit rate:66.5s/it remaining:140:30:07 elapsed:43:18 postfix:loss=9.85
+2026-02-17T05:44:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 26.0it/7.63kit rate:66.7s/it remaining:140:52:39 elapsed:44:25 postfix:loss=9.75
+2026-02-17T05:45:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 27.0it/7.63kit rate:66.6s/it remaining:140:39:42 elapsed:45:32 postfix:loss=9.7
+2026-02-17T05:46:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 28.0it/7.63kit rate:66.5s/it remaining:140:30:36 elapsed:46:38 postfix:loss=9.62
+2026-02-17T05:47:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 29.0it/7.63kit rate:66.5s/it remaining:140:24:01 elapsed:47:45 postfix:loss=9.51
+2026-02-17T05:49:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 30.0it/7.63kit rate:66.5s/it remaining:140:18:00 elapsed:48:51 postfix:loss=9.48
+2026-02-17T05:50:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 31.0it/7.63kit rate:66.4s/it remaining:140:14:29 elapsed:49:57 postfix:loss=9.42
+2026-02-17T05:51:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 32.0it/7.63kit rate:66.8s/it remaining:140:53:14 elapsed:51:05 postfix:loss=9.34
+2026-02-17T05:51:17 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 31.
+2026-02-17T05:51:17 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 31 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-31
+2026-02-17T05:51:17 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-31 for step 31
+2026-02-17T05:51:17 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T05:51:17 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T05:51:17 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T05:51:23 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T05:51:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T05:51:28 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-31 for step 31
+2026-02-17T05:51:28 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-21 after saving new checkpoint.
+2026-02-17T05:51:28 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-21
+2026-02-17T05:51:28 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-21
+2026-02-17T05:51:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T05:51:28 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-21 in 0.02 seconds
+2026-02-17T05:52:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 33.0it/7.63kit rate:68.7s/it remaining:144:53:27 elapsed:52:18 postfix:loss=9.23
+2026-02-17T05:53:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 34.0it/7.63kit rate:68.0s/it remaining:143:27:04 elapsed:53:24 postfix:loss=9.17
+2026-02-17T05:54:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 35.0it/7.63kit rate:67.5s/it remaining:142:25:45 elapsed:54:31 postfix:loss=9.1
+2026-02-17T05:55:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 36.0it/7.63kit rate:67.2s/it remaining:141:43:32 elapsed:55:37 postfix:loss=8.99
+2026-02-17T05:56:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 37.0it/7.63kit rate:67.0s/it remaining:141:13:39 elapsed:56:44 postfix:loss=8.91
+2026-02-17T05:58:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 38.0it/7.63kit rate:66.8s/it remaining:140:52:12 elapsed:57:50 postfix:loss=8.86
+2026-02-17T05:59:08 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 39.0it/7.63kit rate:66.7s/it remaining:140:35:59 elapsed:58:56 postfix:loss=8.75
+2026-02-17T06:00:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 40.0it/7.63kit rate:66.7s/it remaining:140:31:52 elapsed:1:00:03 postfix:loss=8.68
+2026-02-17T06:01:21 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 41.0it/7.63kit rate:66.6s/it remaining:140:22:14 elapsed:1:01:10 postfix:loss=8.61
+2026-02-17T06:02:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 42.0it/7.63kit rate:66.5s/it remaining:140:15:07 elapsed:1:02:16 postfix:loss=8.52
+2026-02-17T06:02:28 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 41.
+2026-02-17T06:02:28 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 41 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-41
+2026-02-17T06:02:28 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-41 for step 41
+2026-02-17T06:02:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T06:02:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T06:02:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T06:02:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T06:02:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T06:02:32 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-41 for step 41
+2026-02-17T06:02:32 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-31 after saving new checkpoint.
+2026-02-17T06:02:32 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-31
+2026-02-17T06:02:32 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-31
+2026-02-17T06:02:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T06:02:32 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-31 in 0.02 seconds
+2026-02-17T06:03:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 43.0it/7.63kit rate:66.6s/it remaining:140:15:23 elapsed:1:03:23 postfix:loss=8.43
+2026-02-17T06:04:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 44.0it/7.63kit rate:66.5s/it remaining:140:08:43 elapsed:1:04:29 postfix:loss=8.38
+2026-02-17T06:05:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 45.0it/7.63kit rate:66.5s/it remaining:140:01:37 elapsed:1:05:35 postfix:loss=8.3
+2026-02-17T06:06:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 46.0it/7.63kit rate:66.4s/it remaining:139:56:18 elapsed:1:06:42 postfix:loss=8.27
+2026-02-17T06:08:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 47.0it/7.63kit rate:66.4s/it remaining:139:51:32 elapsed:1:07:48 postfix:loss=8.2
+2026-02-17T06:09:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 48.0it/7.63kit rate:66.4s/it remaining:139:50:24 elapsed:1:08:54 postfix:loss=8.11
+2026-02-17T06:10:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 49.0it/7.63kit rate:66.4s/it remaining:139:50:55 elapsed:1:10:01 postfix:loss=8.05
+2026-02-17T06:11:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 50.0it/7.63kit rate:66.4s/it remaining:139:49:12 elapsed:1:11:07 postfix:loss=8.02
+2026-02-17T06:12:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 51.0it/7.63kit rate:66.4s/it remaining:139:47:21 elapsed:1:12:14 postfix:loss=7.97
+2026-02-17T06:13:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 52.0it/7.63kit rate:66.4s/it remaining:139:48:57 elapsed:1:13:20 postfix:loss=7.92
+2026-02-17T06:13:32 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 51.
+2026-02-17T06:13:32 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 51 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-51
+2026-02-17T06:13:32 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-51 for step 51
+2026-02-17T06:13:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T06:13:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T06:13:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T06:13:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T06:13:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T06:13:36 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-51 for step 51
+2026-02-17T06:13:36 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-41 after saving new checkpoint.
+2026-02-17T06:13:36 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-41
+2026-02-17T06:13:36 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-41
+2026-02-17T06:13:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T06:13:36 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-41 in 0.02 seconds
+2026-02-17T06:14:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 53.0it/7.63kit rate:66.5s/it remaining:139:55:23 elapsed:1:14:27 postfix:loss=7.83
+2026-02-17T06:15:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 54.0it/7.63kit rate:66.5s/it remaining:139:51:40 elapsed:1:15:33 postfix:loss=7.79
+2026-02-17T06:16:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 55.0it/7.63kit rate:66.4s/it remaining:139:48:41 elapsed:1:16:39 postfix:loss=7.76
+2026-02-17T06:17:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 56.0it/7.63kit rate:66.4s/it remaining:139:46:33 elapsed:1:17:46 postfix:loss=7.73
+2026-02-17T06:19:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 57.0it/7.63kit rate:66.5s/it remaining:139:48:57 elapsed:1:18:52 postfix:loss=7.69
+2026-02-17T06:20:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 58.0it/7.63kit rate:66.5s/it remaining:139:46:54 elapsed:1:19:59 postfix:loss=7.64
+2026-02-17T06:21:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 59.0it/7.63kit rate:66.4s/it remaining:139:44:30 elapsed:1:21:05 postfix:loss=7.64
+2026-02-17T06:22:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 60.0it/7.63kit rate:66.4s/it remaining:139:42:43 elapsed:1:22:12 postfix:loss=7.59
+2026-02-17T06:23:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 61.0it/7.63kit rate:66.4s/it remaining:139:41:12 elapsed:1:23:18 postfix:loss=7.52
+2026-02-17T06:24:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 62.0it/7.63kit rate:66.4s/it remaining:139:40:37 elapsed:1:24:25 postfix:loss=7.52
+2026-02-17T06:24:36 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 61.
+2026-02-17T06:24:36 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 61 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-61
+2026-02-17T06:24:36 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-61 for step 61
+2026-02-17T06:24:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T06:24:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T06:24:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T06:24:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T06:24:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T06:24:40 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-61 for step 61
+2026-02-17T06:24:40 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-51 after saving new checkpoint.
+2026-02-17T06:24:40 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-51
+2026-02-17T06:24:40 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-51
+2026-02-17T06:24:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T06:24:40 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-51 in 0.02 seconds
+2026-02-17T06:25:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 63.0it/7.63kit rate:66.5s/it remaining:139:44:54 elapsed:1:25:31 postfix:loss=7.51
+2026-02-17T06:26:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 64.0it/7.63kit rate:66.7s/it remaining:140:12:18 elapsed:1:26:38 postfix:loss=7.49
+2026-02-17T06:27:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 65.0it/7.63kit rate:66.6s/it remaining:140:00:18 elapsed:1:27:45 postfix:loss=7.47
+2026-02-17T06:29:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 66.0it/7.63kit rate:66.6s/it remaining:139:56:46 elapsed:1:28:51 postfix:loss=7.4
+2026-02-17T06:30:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 67.0it/7.63kit rate:66.5s/it remaining:139:46:29 elapsed:1:29:58 postfix:loss=7.37
+2026-02-17T06:31:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 68.0it/7.63kit rate:66.5s/it remaining:139:38:30 elapsed:1:31:04 postfix:loss=7.36
+2026-02-17T06:32:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 69.0it/7.63kit rate:66.4s/it remaining:139:32:31 elapsed:1:32:10 postfix:loss=7.36
+2026-02-17T06:33:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 70.0it/7.63kit rate:66.4s/it remaining:139:27:52 elapsed:1:33:17 postfix:loss=7.34
+2026-02-17T06:34:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 71.0it/7.63kit rate:66.4s/it remaining:139:24:33 elapsed:1:34:23 postfix:loss=7.3
+2026-02-17T06:35:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 72.0it/7.63kit rate:66.4s/it remaining:139:23:09 elapsed:1:35:30 postfix:loss=7.31
+2026-02-17T06:35:41 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 71.
+2026-02-17T06:35:41 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 71 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-71
+2026-02-17T06:35:41 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-71 for step 71
+2026-02-17T06:35:41 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T06:35:41 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T06:35:41 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T06:35:41 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T06:35:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T06:35:45 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-71 for step 71
+2026-02-17T06:35:45 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-61 after saving new checkpoint.
+2026-02-17T06:35:45 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-61
+2026-02-17T06:35:45 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-61
+2026-02-17T06:35:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T06:35:45 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-61 in 0.02 seconds
+2026-02-17T06:36:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 73.0it/7.63kit rate:66.5s/it remaining:139:30:48 elapsed:1:36:36 postfix:loss=7.3
+2026-02-17T06:37:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 74.0it/7.63kit rate:66.5s/it remaining:139:31:31 elapsed:1:37:43 postfix:loss=7.25
+2026-02-17T06:39:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 75.0it/7.63kit rate:66.5s/it remaining:139:28:33 elapsed:1:38:49 postfix:loss=7.24
+2026-02-17T06:40:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 76.0it/7.63kit rate:66.4s/it remaining:139:25:27 elapsed:1:39:56 postfix:loss=7.19
+2026-02-17T06:41:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 77.0it/7.63kit rate:66.4s/it remaining:139:23:26 elapsed:1:41:02 postfix:loss=7.19
+2026-02-17T06:42:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 78.0it/7.63kit rate:66.4s/it remaining:139:21:12 elapsed:1:42:08 postfix:loss=7.1
+2026-02-17T06:43:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 79.0it/7.63kit rate:66.4s/it remaining:139:19:45 elapsed:1:43:15 postfix:loss=7.1
+2026-02-17T06:44:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 80.0it/7.63kit rate:66.4s/it remaining:139:17:56 elapsed:1:44:21 postfix:loss=7.14
+2026-02-17T06:45:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 81.0it/7.63kit rate:66.4s/it remaining:139:17:41 elapsed:1:45:28 postfix:loss=7.06
+2026-02-17T06:46:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 82.0it/7.63kit rate:66.4s/it remaining:139:15:23 elapsed:1:46:34 postfix:loss=7.06
+2026-02-17T06:46:46 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 81.
+2026-02-17T06:46:46 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 81 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-81
+2026-02-17T06:46:46 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-81 for step 81
+2026-02-17T06:46:46 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T06:46:46 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T06:46:46 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T06:46:46 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T06:46:50 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T06:46:50 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-81 for step 81
+2026-02-17T06:46:50 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-71 after saving new checkpoint.
+2026-02-17T06:46:50 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-71
+2026-02-17T06:46:50 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-71
+2026-02-17T06:46:50 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T06:46:50 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-71 in 0.02 seconds
+2026-02-17T06:47:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 83.0it/7.63kit rate:66.5s/it remaining:139:24:21 elapsed:1:47:41 postfix:loss=7.07
+2026-02-17T06:48:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 84.0it/7.63kit rate:66.5s/it remaining:139:18:57 elapsed:1:48:47 postfix:loss=7.03
+2026-02-17T06:50:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 85.0it/7.63kit rate:66.4s/it remaining:139:14:52 elapsed:1:49:53 postfix:loss=7.01
+2026-02-17T06:51:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 86.0it/7.63kit rate:66.4s/it remaining:139:11:41 elapsed:1:51:00 postfix:loss=6.99
+2026-02-17T06:52:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 87.0it/7.63kit rate:66.4s/it remaining:139:09:01 elapsed:1:52:06 postfix:loss=6.97
+2026-02-17T06:53:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 88.0it/7.63kit rate:66.4s/it remaining:139:06:35 elapsed:1:53:13 postfix:loss=6.93
+2026-02-17T06:54:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 89.0it/7.63kit rate:66.4s/it remaining:139:05:23 elapsed:1:54:19 postfix:loss=6.89
+2026-02-17T06:55:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 90.0it/7.63kit rate:66.4s/it remaining:139:04:22 elapsed:1:55:25 postfix:loss=6.86
+2026-02-17T06:56:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 91.0it/7.63kit rate:66.4s/it remaining:139:06:53 elapsed:1:56:32 postfix:loss=6.87
+2026-02-17T06:57:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 92.0it/7.63kit rate:66.4s/it remaining:139:06:47 elapsed:1:57:38 postfix:loss=6.82
+2026-02-17T06:57:50 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 91.
+2026-02-17T06:57:50 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 91 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-91
+2026-02-17T06:57:50 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-91 for step 91
+2026-02-17T06:57:50 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T06:57:50 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T06:57:50 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T06:57:50 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T06:57:54 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T06:57:54 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-91 for step 91
+2026-02-17T06:57:54 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-81 after saving new checkpoint.
+2026-02-17T06:57:54 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-81
+2026-02-17T06:57:54 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T06:57:54 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-81
+2026-02-17T06:57:54 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-81 in 0.02 seconds
+2026-02-17T06:58:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 93.0it/7.63kit rate:66.5s/it remaining:139:11:43 elapsed:1:58:45 postfix:loss=6.8
+2026-02-17T07:00:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 94.0it/7.63kit rate:66.5s/it remaining:139:09:06 elapsed:1:59:51 postfix:loss=6.82
+2026-02-17T07:01:10 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 95.0it/7.63kit rate:66.5s/it remaining:139:06:35 elapsed:2:00:58 postfix:loss=6.78
+2026-02-17T07:02:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 96.0it/7.63kit rate:67.6s/it remaining:141:26:28 elapsed:2:02:08 postfix:loss=6.75
+2026-02-17T07:03:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 97.0it/7.63kit rate:67.3s/it remaining:140:43:21 elapsed:2:03:15 postfix:loss=6.78
+2026-02-17T07:04:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 98.0it/7.63kit rate:67.0s/it remaining:140:11:46 elapsed:2:04:21 postfix:loss=6.71
+2026-02-17T07:05:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 99.0it/7.63kit rate:66.8s/it remaining:139:49:21 elapsed:2:05:27 postfix:loss=6.69
+2026-02-17T07:06:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 100it/7.63kit rate:66.8s/it remaining:139:39:28 elapsed:2:06:34 postfix:loss=6.7
+2026-02-17T07:07:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 101it/7.63kit rate:66.7s/it remaining:139:25:16 elapsed:2:07:40 postfix:loss=6.71
+2026-02-17T07:07:52 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 100.
+2026-02-17T07:07:52 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 100 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-100
+2026-02-17T07:07:52 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-100 for step 100
+2026-02-17T07:07:52 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T07:07:52 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T07:07:52 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T07:07:52 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T07:07:56 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T07:07:56 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-100 for step 100
+2026-02-17T07:07:56 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-91 after saving new checkpoint.
+2026-02-17T07:07:56 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-91
+2026-02-17T07:07:56 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-91
+2026-02-17T07:07:56 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T07:07:56 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-91 in 0.02 seconds
+2026-02-17T07:08:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 102it/7.63kit rate:66.7s/it remaining:139:23:12 elapsed:2:08:47 postfix:loss=6.65
+2026-02-17T07:10:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 103it/7.63kit rate:66.6s/it remaining:139:12:16 elapsed:2:09:53 postfix:loss=6.63
+2026-02-17T07:11:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 104it/7.63kit rate:66.5s/it remaining:139:04:32 elapsed:2:11:00 postfix:loss=6.63
+2026-02-17T07:12:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 105it/7.63kit rate:66.5s/it remaining:138:58:18 elapsed:2:12:06 postfix:loss=6.6
+2026-02-17T07:13:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 106it/7.63kit rate:66.5s/it remaining:138:53:50 elapsed:2:13:13 postfix:loss=6.57
+2026-02-17T07:14:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 107it/7.63kit rate:66.4s/it remaining:138:50:57 elapsed:2:14:19 postfix:loss=6.57
+2026-02-17T07:15:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 108it/7.63kit rate:66.5s/it remaining:138:51:39 elapsed:2:15:26 postfix:loss=6.56
+2026-02-17T07:16:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 109it/7.63kit rate:66.4s/it remaining:138:47:35 elapsed:2:16:32 postfix:loss=6.54
+2026-02-17T07:17:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 110it/7.63kit rate:66.4s/it remaining:138:45:16 elapsed:2:17:38 postfix:loss=6.55
+2026-02-17T07:18:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 111it/7.63kit rate:66.4s/it remaining:138:43:41 elapsed:2:18:45 postfix:loss=6.55
+2026-02-17T07:18:56 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 110.
+2026-02-17T07:18:56 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 110 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-110
+2026-02-17T07:18:56 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-110 for step 110
+2026-02-17T07:18:57 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T07:18:57 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T07:18:57 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T07:18:57 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T07:19:01 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T07:19:01 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-110 for step 110
+2026-02-17T07:19:01 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-100 after saving new checkpoint.
+2026-02-17T07:19:01 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-100
+2026-02-17T07:19:01 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-100
+2026-02-17T07:19:01 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T07:19:01 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-100 in 0.02 seconds
+2026-02-17T07:20:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 112it/7.63kit rate:66.5s/it remaining:138:51:01 elapsed:2:19:51 postfix:loss=6.5
+2026-02-17T07:21:10 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 113it/7.63kit rate:66.7s/it remaining:139:14:53 elapsed:2:20:59 postfix:loss=6.52
+2026-02-17T07:22:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 114it/7.63kit rate:66.6s/it remaining:139:04:30 elapsed:2:22:05 postfix:loss=6.48
+2026-02-17T07:23:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 115it/7.63kit rate:66.6s/it remaining:138:57:31 elapsed:2:23:11 postfix:loss=6.5
+2026-02-17T07:24:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 116it/7.63kit rate:66.5s/it remaining:138:52:46 elapsed:2:24:18 postfix:loss=6.46
+2026-02-17T07:25:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 117it/7.63kit rate:66.5s/it remaining:138:51:36 elapsed:2:25:24 postfix:loss=6.44
+2026-02-17T07:26:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 118it/7.63kit rate:66.5s/it remaining:138:48:04 elapsed:2:26:31 postfix:loss=6.44
+2026-02-17T07:27:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 119it/7.63kit rate:66.5s/it remaining:138:45:08 elapsed:2:27:37 postfix:loss=6.42
+2026-02-17T07:28:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 120it/7.63kit rate:66.5s/it remaining:138:42:02 elapsed:2:28:44 postfix:loss=6.38
+2026-02-17T07:30:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 121it/7.63kit rate:66.5s/it remaining:138:40:07 elapsed:2:29:50 postfix:loss=6.38
+2026-02-17T07:30:02 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 120.
+2026-02-17T07:30:02 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 120 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-120
+2026-02-17T07:30:02 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-120 for step 120
+2026-02-17T07:30:02 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T07:30:02 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T07:30:02 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T07:30:02 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T07:30:07 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T07:30:07 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-120 for step 120
+2026-02-17T07:30:07 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-110 after saving new checkpoint.
+2026-02-17T07:30:07 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-110
+2026-02-17T07:30:07 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-110
+2026-02-17T07:30:07 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T07:30:07 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-110 in 0.02 seconds
+2026-02-17T07:31:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 122it/7.63kit rate:66.6s/it remaining:138:51:12 elapsed:2:30:57 postfix:loss=6.38
+2026-02-17T07:32:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 123it/7.63kit rate:66.5s/it remaining:138:42:04 elapsed:2:32:03 postfix:loss=6.35
+2026-02-17T07:33:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 124it/7.63kit rate:66.5s/it remaining:138:36:55 elapsed:2:33:10 postfix:loss=6.33
+2026-02-17T07:34:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 125it/7.63kit rate:66.5s/it remaining:138:32:28 elapsed:2:34:16 postfix:loss=6.33
+2026-02-17T07:35:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 126it/7.63kit rate:66.5s/it remaining:138:31:31 elapsed:2:35:23 postfix:loss=6.29
+2026-02-17T07:36:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 127it/7.63kit rate:66.4s/it remaining:138:28:22 elapsed:2:36:29 postfix:loss=6.31
+2026-02-17T07:37:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 128it/7.63kit rate:67.1s/it remaining:139:51:19 elapsed:2:37:38 postfix:loss=6.29
+2026-02-17T07:38:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 129it/7.63kit rate:66.9s/it remaining:139:23:23 elapsed:2:38:44 postfix:loss=6.29
+2026-02-17T07:40:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 130it/7.63kit rate:66.7s/it remaining:139:03:19 elapsed:2:39:51 postfix:loss=6.27
+2026-02-17T07:41:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 131it/7.63kit rate:66.6s/it remaining:138:49:55 elapsed:2:40:57 postfix:loss=6.28
+2026-02-17T07:41:09 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 130.
+2026-02-17T07:41:09 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 130 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-130
+2026-02-17T07:41:09 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-130 for step 130
+2026-02-17T07:41:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T07:41:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T07:41:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T07:41:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T07:41:13 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T07:41:13 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-130 for step 130
+2026-02-17T07:41:13 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-120 after saving new checkpoint.
+2026-02-17T07:41:13 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-120
+2026-02-17T07:41:13 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-120
+2026-02-17T07:41:13 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T07:41:13 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-120 in 0.02 seconds
+2026-02-17T07:42:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 132it/7.63kit rate:66.6s/it remaining:138:48:32 elapsed:2:42:04 postfix:loss=6.23
+2026-02-17T07:43:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 133it/7.63kit rate:66.6s/it remaining:138:39:17 elapsed:2:43:10 postfix:loss=6.3
+2026-02-17T07:44:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 134it/7.63kit rate:66.6s/it remaining:138:38:10 elapsed:2:44:17 postfix:loss=6.27
+2026-02-17T07:45:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 135it/7.63kit rate:66.5s/it remaining:138:31:22 elapsed:2:45:23 postfix:loss=6.22
+2026-02-17T07:46:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 136it/7.63kit rate:66.5s/it remaining:138:25:31 elapsed:2:46:30 postfix:loss=6.23
+2026-02-17T07:47:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 137it/7.63kit rate:66.5s/it remaining:138:21:52 elapsed:2:47:36 postfix:loss=6.25
+2026-02-17T07:48:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 138it/7.63kit rate:66.5s/it remaining:138:18:43 elapsed:2:48:42 postfix:loss=6.21
+2026-02-17T07:50:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 139it/7.63kit rate:66.5s/it remaining:138:16:18 elapsed:2:49:49 postfix:loss=6.23
+2026-02-17T07:51:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 140it/7.63kit rate:66.4s/it remaining:138:14:18 elapsed:2:50:55 postfix:loss=6.2
+2026-02-17T07:52:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 141it/7.63kit rate:66.4s/it remaining:138:13:09 elapsed:2:52:02 postfix:loss=6.21
+2026-02-17T07:52:13 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 140.
+2026-02-17T07:52:13 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 140 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-140
+2026-02-17T07:52:13 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-140 for step 140
+2026-02-17T07:52:13 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T07:52:13 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T07:52:13 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T07:52:14 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T07:52:17 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T07:52:17 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-140 for step 140
+2026-02-17T07:52:17 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-130 after saving new checkpoint.
+2026-02-17T07:52:17 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-130
+2026-02-17T07:52:17 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T07:52:17 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-130
+2026-02-17T07:52:17 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-130 in 0.02 seconds
+2026-02-17T07:53:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 142it/7.63kit rate:66.5s/it remaining:138:17:22 elapsed:2:53:08 postfix:loss=6.17
+2026-02-17T07:54:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 143it/7.63kit rate:66.5s/it remaining:138:16:02 elapsed:2:54:15 postfix:loss=6.18
+2026-02-17T07:55:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 144it/7.63kit rate:66.5s/it remaining:138:12:00 elapsed:2:55:21 postfix:loss=6.16
+2026-02-17T07:56:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 145it/7.63kit rate:66.4s/it remaining:138:08:21 elapsed:2:56:28 postfix:loss=6.15
+2026-02-17T07:57:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 146it/7.63kit rate:66.4s/it remaining:138:04:54 elapsed:2:57:34 postfix:loss=6.16
+2026-02-17T07:58:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 147it/7.63kit rate:66.4s/it remaining:138:02:19 elapsed:2:58:40 postfix:loss=6.14
+2026-02-17T07:59:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 148it/7.63kit rate:66.4s/it remaining:138:00:43 elapsed:2:59:47 postfix:loss=6.1
+2026-02-17T08:01:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 149it/7.63kit rate:66.4s/it remaining:137:59:09 elapsed:3:00:53 postfix:loss=6.14
+2026-02-17T08:02:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 150it/7.63kit rate:66.4s/it remaining:137:57:16 elapsed:3:01:59 postfix:loss=6.07
+2026-02-17T08:03:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 151it/7.63kit rate:66.4s/it remaining:137:59:28 elapsed:3:03:06 postfix:loss=6.08
+2026-02-17T08:03:18 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 150.
+2026-02-17T08:03:18 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 150 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-150
+2026-02-17T08:03:18 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-150 for step 150
+2026-02-17T08:03:18 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T08:03:18 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T08:03:18 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T08:03:18 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T08:03:22 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T08:03:22 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-150 for step 150
+2026-02-17T08:03:22 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-140 after saving new checkpoint.
+2026-02-17T08:03:22 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-140
+2026-02-17T08:03:22 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-140
+2026-02-17T08:03:22 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T08:03:22 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-140 in 0.02 seconds
+2026-02-17T08:04:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 152it/7.63kit rate:66.5s/it remaining:138:06:28 elapsed:3:04:13 postfix:loss=6.1
+2026-02-17T08:05:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 153it/7.63kit rate:66.5s/it remaining:138:02:48 elapsed:3:05:19 postfix:loss=6.1
+2026-02-17T08:06:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 154it/7.63kit rate:66.5s/it remaining:137:59:50 elapsed:3:06:25 postfix:loss=6.09
+2026-02-17T08:07:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 155it/7.63kit rate:66.4s/it remaining:137:57:18 elapsed:3:07:32 postfix:loss=6.06
+2026-02-17T08:08:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 156it/7.63kit rate:66.4s/it remaining:137:55:07 elapsed:3:08:38 postfix:loss=6.06
+2026-02-17T08:09:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 157it/7.63kit rate:66.4s/it remaining:137:54:47 elapsed:3:09:45 postfix:loss=6.02
+2026-02-17T08:11:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 158it/7.63kit rate:66.4s/it remaining:137:55:01 elapsed:3:10:51 postfix:loss=6.06
+2026-02-17T08:12:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 159it/7.63kit rate:66.4s/it remaining:137:53:39 elapsed:3:11:58 postfix:loss=6.01
+2026-02-17T08:13:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 160it/7.63kit rate:66.9s/it remaining:138:45:17 elapsed:3:13:05 postfix:loss=6
+2026-02-17T08:14:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 161it/7.63kit rate:66.7s/it remaining:138:28:56 elapsed:3:14:12 postfix:loss=6.01
+2026-02-17T08:14:24 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 160.
+2026-02-17T08:14:24 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 160 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-160
+2026-02-17T08:14:24 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-160 for step 160
+2026-02-17T08:14:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T08:14:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T08:14:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T08:14:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T08:14:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T08:14:28 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-160 for step 160
+2026-02-17T08:14:28 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-150 after saving new checkpoint.
+2026-02-17T08:14:28 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-150
+2026-02-17T08:14:28 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-150
+2026-02-17T08:14:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T08:14:28 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-150 in 0.02 seconds
+2026-02-17T08:15:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 162it/7.63kit rate:66.7s/it remaining:138:24:34 elapsed:3:15:19 postfix:loss=6.03
+2026-02-17T08:16:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 163it/7.63kit rate:66.6s/it remaining:138:11:16 elapsed:3:16:25 postfix:loss=5.97
+2026-02-17T08:17:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 164it/7.63kit rate:66.6s/it remaining:138:02:02 elapsed:3:17:31 postfix:loss=6.01
+2026-02-17T08:18:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 165it/7.63kit rate:66.5s/it remaining:137:55:39 elapsed:3:18:38 postfix:loss=6.01
+2026-02-17T08:19:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 166it/7.63kit rate:66.5s/it remaining:137:51:10 elapsed:3:19:44 postfix:loss=5.98
+2026-02-17T08:21:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 167it/7.63kit rate:66.5s/it remaining:137:46:43 elapsed:3:20:51 postfix:loss=5.98
+2026-02-17T08:22:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 168it/7.63kit rate:66.5s/it remaining:137:47:05 elapsed:3:21:57 postfix:loss=5.98
+2026-02-17T08:23:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 169it/7.63kit rate:66.5s/it remaining:137:44:05 elapsed:3:23:04 postfix:loss=5.95
+2026-02-17T08:24:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 170it/7.63kit rate:66.4s/it remaining:137:41:47 elapsed:3:24:10 postfix:loss=5.93
+2026-02-17T08:25:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 171it/7.63kit rate:66.4s/it remaining:137:40:05 elapsed:3:25:16 postfix:loss=5.93
+2026-02-17T08:25:28 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 170.
+2026-02-17T08:25:28 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 170 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-170
+2026-02-17T08:25:28 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-170 for step 170
+2026-02-17T08:25:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T08:25:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T08:25:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T08:25:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T08:25:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T08:25:32 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-170 for step 170
+2026-02-17T08:25:32 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-160 after saving new checkpoint.
+2026-02-17T08:25:32 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-160
+2026-02-17T08:25:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T08:25:32 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-160
+2026-02-17T08:25:32 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-160 in 0.02 seconds
+2026-02-17T08:26:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 172it/7.63kit rate:66.5s/it remaining:137:48:49 elapsed:3:26:23 postfix:loss=5.97
+2026-02-17T08:27:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 173it/7.63kit rate:66.5s/it remaining:137:46:35 elapsed:3:27:30 postfix:loss=5.93
+2026-02-17T08:28:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 174it/7.63kit rate:66.5s/it remaining:137:43:33 elapsed:3:28:36 postfix:loss=5.93
+2026-02-17T08:29:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 175it/7.63kit rate:66.5s/it remaining:137:40:27 elapsed:3:29:43 postfix:loss=5.88
+2026-02-17T08:31:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 176it/7.63kit rate:66.5s/it remaining:137:37:55 elapsed:3:30:49 postfix:loss=5.9
+2026-02-17T08:32:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 177it/7.63kit rate:66.5s/it remaining:137:39:44 elapsed:3:31:56 postfix:loss=5.9
+2026-02-17T08:33:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 178it/7.63kit rate:66.5s/it remaining:137:36:45 elapsed:3:33:02 postfix:loss=5.94
+2026-02-17T08:34:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 179it/7.63kit rate:66.5s/it remaining:137:34:14 elapsed:3:34:08 postfix:loss=5.88
+2026-02-17T08:35:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 180it/7.63kit rate:66.5s/it remaining:137:32:02 elapsed:3:35:15 postfix:loss=5.9
+2026-02-17T08:36:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 181it/7.63kit rate:66.5s/it remaining:137:32:01 elapsed:3:36:21 postfix:loss=5.89
+2026-02-17T08:36:33 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 180.
+2026-02-17T08:36:33 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 180 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-180
+2026-02-17T08:36:33 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-180 for step 180
+2026-02-17T08:36:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T08:36:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T08:36:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T08:36:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T08:36:37 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T08:36:37 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-180 for step 180
+2026-02-17T08:36:37 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-170 after saving new checkpoint.
+2026-02-17T08:36:37 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-170
+2026-02-17T08:36:37 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-170
+2026-02-17T08:36:37 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T08:36:37 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-170 in 0.02 seconds
+2026-02-17T08:37:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 182it/7.63kit rate:66.5s/it remaining:137:37:51 elapsed:3:37:28 postfix:loss=5.85
+2026-02-17T08:38:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 183it/7.63kit rate:66.5s/it remaining:137:33:09 elapsed:3:38:34 postfix:loss=5.83
+2026-02-17T08:39:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 184it/7.63kit rate:66.5s/it remaining:137:28:56 elapsed:3:39:41 postfix:loss=5.87
+2026-02-17T08:40:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 185it/7.63kit rate:66.5s/it remaining:137:30:11 elapsed:3:40:47 postfix:loss=5.84
+2026-02-17T08:42:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 186it/7.63kit rate:66.5s/it remaining:137:26:38 elapsed:3:41:54 postfix:loss=5.82
+2026-02-17T08:43:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 187it/7.63kit rate:66.5s/it remaining:137:23:30 elapsed:3:43:00 postfix:loss=5.85
+2026-02-17T08:44:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 188it/7.63kit rate:66.4s/it remaining:137:20:46 elapsed:3:44:07 postfix:loss=5.84
+2026-02-17T08:45:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 189it/7.63kit rate:66.4s/it remaining:137:19:24 elapsed:3:45:13 postfix:loss=5.79
+2026-02-17T08:46:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 190it/7.63kit rate:66.4s/it remaining:137:17:46 elapsed:3:46:19 postfix:loss=5.83
+2026-02-17T08:47:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 191it/7.63kit rate:66.4s/it remaining:137:16:33 elapsed:3:47:26 postfix:loss=5.79
+2026-02-17T08:47:38 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 190.
+2026-02-17T08:47:38 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 190 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-190
+2026-02-17T08:47:38 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-190 for step 190
+2026-02-17T08:47:38 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T08:47:38 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T08:47:38 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T08:47:38 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T08:47:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T08:47:45 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-190 for step 190
+2026-02-17T08:47:45 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-180 after saving new checkpoint.
+2026-02-17T08:47:45 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-180
+2026-02-17T08:47:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T08:47:45 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-180
+2026-02-17T08:47:45 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-180 in 0.02 seconds
+2026-02-17T08:48:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 192it/7.63kit rate:67.4s/it remaining:139:19:01 elapsed:3:48:36 postfix:loss=5.83
+2026-02-17T08:49:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 193it/7.63kit rate:67.1s/it remaining:138:42:09 elapsed:3:49:42 postfix:loss=5.78
+2026-02-17T08:51:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 194it/7.63kit rate:67.0s/it remaining:138:22:15 elapsed:3:50:49 postfix:loss=5.82
+2026-02-17T08:52:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 195it/7.63kit rate:66.8s/it remaining:138:01:40 elapsed:3:51:55 postfix:loss=5.81
+2026-02-17T08:53:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 196it/7.63kit rate:66.7s/it remaining:137:45:42 elapsed:3:53:02 postfix:loss=5.79
+2026-02-17T08:54:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 197it/7.63kit rate:66.6s/it remaining:137:35:21 elapsed:3:54:08 postfix:loss=5.75
+2026-02-17T08:55:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 198it/7.63kit rate:66.6s/it remaining:137:27:29 elapsed:3:55:15 postfix:loss=5.73
+2026-02-17T08:56:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 199it/7.63kit rate:66.5s/it remaining:137:21:37 elapsed:3:56:21 postfix:loss=5.76
+2026-02-17T08:57:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 200it/7.63kit rate:66.5s/it remaining:137:16:42 elapsed:3:57:27 postfix:loss=5.74
+2026-02-17T08:57:39 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 199.
+2026-02-17T08:57:39 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 199 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-199
+2026-02-17T08:57:39 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-199 for step 199
+2026-02-17T08:57:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T08:57:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T08:57:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T08:57:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T08:57:43 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T08:57:43 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-199 for step 199
+2026-02-17T08:57:43 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-190 after saving new checkpoint.
+2026-02-17T08:57:43 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-190
+2026-02-17T08:57:43 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-190
+2026-02-17T08:57:43 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T08:57:43 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-190 in 0.02 seconds
+2026-02-17T08:58:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 201it/7.63kit rate:66.6s/it remaining:137:21:19 elapsed:3:58:34 postfix:loss=5.74
+2026-02-17T08:59:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 202it/7.63kit rate:66.8s/it remaining:137:44:09 elapsed:3:59:41 postfix:loss=5.77
+2026-02-17T09:01:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 203it/7.63kit rate:66.7s/it remaining:137:33:54 elapsed:4:00:48 postfix:loss=5.76
+2026-02-17T09:02:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 204it/7.63kit rate:66.6s/it remaining:137:22:30 elapsed:4:01:54 postfix:loss=5.69
+2026-02-17T09:03:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 205it/7.63kit rate:66.5s/it remaining:137:14:55 elapsed:4:03:01 postfix:loss=5.73
+2026-02-17T09:04:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 206it/7.63kit rate:66.5s/it remaining:137:09:26 elapsed:4:04:07 postfix:loss=5.75
+2026-02-17T09:05:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 207it/7.63kit rate:66.5s/it remaining:137:05:14 elapsed:4:05:14 postfix:loss=5.73
+2026-02-17T09:06:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 208it/7.63kit rate:66.5s/it remaining:137:01:04 elapsed:4:06:20 postfix:loss=5.68
+2026-02-17T09:07:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 209it/7.63kit rate:66.4s/it remaining:136:57:38 elapsed:4:07:26 postfix:loss=5.72
+2026-02-17T09:08:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 210it/7.63kit rate:66.4s/it remaining:136:55:50 elapsed:4:08:33 postfix:loss=5.66
+2026-02-17T09:08:44 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 209.
+2026-02-17T09:08:44 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 209 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-209
+2026-02-17T09:08:45 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-209 for step 209
+2026-02-17T09:08:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T09:08:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T09:08:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T09:08:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T09:08:48 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T09:08:48 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-209 for step 209
+2026-02-17T09:08:48 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-199 after saving new checkpoint.
+2026-02-17T09:08:48 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-199
+2026-02-17T09:08:48 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T09:08:48 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-199
+2026-02-17T09:08:48 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-199 in 0.02 seconds
+2026-02-17T09:09:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 211it/7.63kit rate:66.5s/it remaining:137:04:40 elapsed:4:09:39 postfix:loss=5.68
+2026-02-17T09:10:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 212it/7.63kit rate:66.5s/it remaining:137:01:37 elapsed:4:10:46 postfix:loss=5.7
+2026-02-17T09:12:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 213it/7.63kit rate:66.5s/it remaining:136:58:10 elapsed:4:11:52 postfix:loss=5.67
+2026-02-17T09:13:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 214it/7.63kit rate:66.5s/it remaining:136:56:26 elapsed:4:12:59 postfix:loss=5.7
+2026-02-17T09:14:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 215it/7.63kit rate:66.5s/it remaining:136:54:12 elapsed:4:14:05 postfix:loss=5.63
+2026-02-17T09:15:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 216it/7.63kit rate:66.5s/it remaining:136:51:46 elapsed:4:15:12 postfix:loss=5.69
+2026-02-17T09:16:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 217it/7.63kit rate:66.5s/it remaining:136:50:35 elapsed:4:16:18 postfix:loss=5.64
+2026-02-17T09:17:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 218it/7.63kit rate:66.5s/it remaining:136:49:52 elapsed:4:17:25 postfix:loss=5.66
+2026-02-17T09:18:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 219it/7.63kit rate:66.5s/it remaining:136:48:36 elapsed:4:18:31 postfix:loss=5.59
+2026-02-17T09:19:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 220it/7.63kit rate:66.5s/it remaining:136:49:59 elapsed:4:19:38 postfix:loss=5.63
+2026-02-17T09:19:49 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 219.
+2026-02-17T09:19:49 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 219 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-219
+2026-02-17T09:19:49 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-219 for step 219
+2026-02-17T09:19:49 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T09:19:49 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T09:19:49 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T09:19:49 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T09:19:54 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T09:19:54 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-219 for step 219
+2026-02-17T09:19:54 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-209 after saving new checkpoint.
+2026-02-17T09:19:54 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-209
+2026-02-17T09:19:54 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-209
+2026-02-17T09:19:54 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T09:19:54 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-209 in 0.02 seconds
+2026-02-17T09:20:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 221it/7.63kit rate:66.5s/it remaining:136:57:15 elapsed:4:20:44 postfix:loss=5.63
+2026-02-17T09:22:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 222it/7.63kit rate:66.5s/it remaining:136:51:29 elapsed:4:21:51 postfix:loss=5.64
+2026-02-17T09:23:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 223it/7.63kit rate:66.5s/it remaining:136:46:57 elapsed:4:22:57 postfix:loss=5.63
+2026-02-17T09:24:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 224it/7.63kit rate:66.7s/it remaining:137:17:08 elapsed:4:24:04 postfix:loss=5.6
+2026-02-17T09:25:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 225it/7.63kit rate:66.6s/it remaining:137:05:20 elapsed:4:25:11 postfix:loss=5.66
+2026-02-17T09:26:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 226it/7.63kit rate:66.6s/it remaining:136:56:20 elapsed:4:26:17 postfix:loss=5.63
+2026-02-17T09:27:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 227it/7.63kit rate:66.5s/it remaining:136:50:30 elapsed:4:27:24 postfix:loss=5.61
+2026-02-17T09:28:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 228it/7.63kit rate:66.6s/it remaining:136:51:46 elapsed:4:28:30 postfix:loss=5.63
+2026-02-17T09:29:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 229it/7.63kit rate:66.5s/it remaining:136:44:46 elapsed:4:29:37 postfix:loss=5.59
+2026-02-17T09:30:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 230it/7.63kit rate:66.5s/it remaining:136:40:44 elapsed:4:30:43 postfix:loss=5.6
+2026-02-17T09:30:55 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 229.
+2026-02-17T09:30:55 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 229 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-229
+2026-02-17T09:30:55 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-229 for step 229
+2026-02-17T09:30:55 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T09:30:55 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T09:30:55 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T09:30:55 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T09:30:59 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T09:30:59 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-229 for step 229
+2026-02-17T09:30:59 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-219 after saving new checkpoint.
+2026-02-17T09:30:59 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-219
+2026-02-17T09:30:59 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-219
+2026-02-17T09:30:59 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T09:30:59 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-219 in 0.02 seconds
+2026-02-17T09:32:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 231it/7.63kit rate:66.5s/it remaining:136:45:50 elapsed:4:31:50 postfix:loss=5.59
+2026-02-17T09:33:08 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 232it/7.63kit rate:66.5s/it remaining:136:43:08 elapsed:4:32:56 postfix:loss=5.54
+2026-02-17T09:34:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 233it/7.63kit rate:66.5s/it remaining:136:39:29 elapsed:4:34:03 postfix:loss=5.61
+2026-02-17T09:35:21 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 234it/7.63kit rate:66.5s/it remaining:136:37:28 elapsed:4:35:09 postfix:loss=5.58
+2026-02-17T09:36:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 235it/7.63kit rate:66.5s/it remaining:136:35:29 elapsed:4:36:16 postfix:loss=5.56
+2026-02-17T09:37:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 236it/7.63kit rate:66.5s/it remaining:136:33:04 elapsed:4:37:22 postfix:loss=5.52
+2026-02-17T09:38:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 237it/7.63kit rate:66.5s/it remaining:136:30:46 elapsed:4:38:29 postfix:loss=5.57
+2026-02-17T09:39:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 238it/7.63kit rate:66.5s/it remaining:136:29:24 elapsed:4:39:35 postfix:loss=5.57
+2026-02-17T09:40:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 239it/7.63kit rate:66.5s/it remaining:136:28:24 elapsed:4:40:42 postfix:loss=5.53
+2026-02-17T09:42:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 240it/7.63kit rate:66.5s/it remaining:136:27:06 elapsed:4:41:48 postfix:loss=5.58
+2026-02-17T09:42:00 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 239.
+2026-02-17T09:42:00 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 239 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-239
+2026-02-17T09:42:00 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-239 for step 239
+2026-02-17T09:42:00 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T09:42:00 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T09:42:00 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T09:42:00 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T09:42:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T09:42:04 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-239 for step 239
+2026-02-17T09:42:04 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-229 after saving new checkpoint.
+2026-02-17T09:42:04 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-229
+2026-02-17T09:42:04 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-229
+2026-02-17T09:42:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T09:42:04 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-229 in 0.02 seconds
+2026-02-17T09:43:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 241it/7.63kit rate:66.5s/it remaining:136:33:03 elapsed:4:42:55 postfix:loss=5.55
+2026-02-17T09:44:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 242it/7.63kit rate:66.5s/it remaining:136:30:02 elapsed:4:44:01 postfix:loss=5.56
+2026-02-17T09:45:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 243it/7.63kit rate:66.5s/it remaining:136:25:44 elapsed:4:45:08 postfix:loss=5.53
+2026-02-17T09:46:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 244it/7.63kit rate:66.5s/it remaining:136:22:38 elapsed:4:46:14 postfix:loss=5.56
+2026-02-17T09:47:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 245it/7.63kit rate:66.5s/it remaining:136:19:06 elapsed:4:47:21 postfix:loss=5.5
+2026-02-17T09:48:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 246it/7.63kit rate:66.4s/it remaining:136:16:44 elapsed:4:48:27 postfix:loss=5.58
+2026-02-17T09:49:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 247it/7.63kit rate:66.4s/it remaining:136:15:13 elapsed:4:49:33 postfix:loss=5.58
+2026-02-17T09:50:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 248it/7.63kit rate:66.5s/it remaining:136:15:57 elapsed:4:50:40 postfix:loss=5.51
+2026-02-17T09:51:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 249it/7.63kit rate:66.4s/it remaining:136:12:52 elapsed:4:51:46 postfix:loss=5.49
+2026-02-17T09:53:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 250it/7.63kit rate:66.4s/it remaining:136:11:31 elapsed:4:52:53 postfix:loss=5.51
+2026-02-17T09:53:04 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 249.
+2026-02-17T09:53:04 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 249 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-249
+2026-02-17T09:53:04 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-249 for step 249
+2026-02-17T09:53:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T09:53:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T09:53:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T09:53:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T09:53:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T09:53:08 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-249 for step 249
+2026-02-17T09:53:08 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-239 after saving new checkpoint.
+2026-02-17T09:53:08 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-239
+2026-02-17T09:53:08 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-239
+2026-02-17T09:53:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T09:53:08 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-239 in 0.02 seconds
+2026-02-17T09:54:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 251it/7.63kit rate:66.5s/it remaining:136:17:26 elapsed:4:53:59 postfix:loss=5.53
+2026-02-17T09:55:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 252it/7.63kit rate:66.5s/it remaining:136:15:04 elapsed:4:55:06 postfix:loss=5.53
+2026-02-17T09:56:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 253it/7.63kit rate:66.5s/it remaining:136:12:47 elapsed:4:56:12 postfix:loss=5.51
+2026-02-17T09:57:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 254it/7.63kit rate:66.7s/it remaining:136:40:59 elapsed:4:57:20 postfix:loss=5.49
+2026-02-17T09:58:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 255it/7.63kit rate:66.6s/it remaining:136:29:42 elapsed:4:58:26 postfix:loss=5.5
+2026-02-17T09:59:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 256it/7.63kit rate:67.0s/it remaining:137:10:02 elapsed:4:59:34 postfix:loss=5.47
+2026-02-17T10:00:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 257it/7.63kit rate:66.8s/it remaining:136:49:16 elapsed:5:00:40 postfix:loss=5.49
+2026-02-17T10:01:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 258it/7.63kit rate:66.7s/it remaining:136:34:46 elapsed:5:01:47 postfix:loss=5.5
+2026-02-17T10:03:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 259it/7.63kit rate:66.6s/it remaining:136:24:06 elapsed:5:02:53 postfix:loss=5.52
+2026-02-17T10:03:05 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 258.
+2026-02-17T10:03:05 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 258 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-258
+2026-02-17T10:03:05 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-258 for step 258
+2026-02-17T10:03:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T10:03:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T10:03:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T10:03:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T10:03:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T10:03:09 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-258 for step 258
+2026-02-17T10:03:09 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-249 after saving new checkpoint.
+2026-02-17T10:03:09 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-249
+2026-02-17T10:03:09 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-249
+2026-02-17T10:03:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T10:03:09 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-249 in 0.02 seconds
+2026-02-17T10:04:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 260it/7.63kit rate:66.6s/it remaining:136:23:28 elapsed:5:04:00 postfix:loss=5.49
+2026-02-17T10:05:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 261it/7.63kit rate:66.6s/it remaining:136:15:41 elapsed:5:05:06 postfix:loss=5.49
+2026-02-17T10:06:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 262it/7.63kit rate:66.6s/it remaining:136:15:35 elapsed:5:06:13 postfix:loss=5.46
+2026-02-17T10:07:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 263it/7.63kit rate:66.5s/it remaining:136:07:50 elapsed:5:07:19 postfix:loss=5.49
+2026-02-17T10:08:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 264it/7.63kit rate:66.5s/it remaining:136:02:01 elapsed:5:08:25 postfix:loss=5.45
+2026-02-17T10:09:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 265it/7.63kit rate:66.5s/it remaining:135:57:57 elapsed:5:09:32 postfix:loss=5.52
+2026-02-17T10:10:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 266it/7.63kit rate:66.5s/it remaining:135:55:38 elapsed:5:10:38 postfix:loss=5.45
+2026-02-17T10:11:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 267it/7.63kit rate:66.4s/it remaining:135:52:48 elapsed:5:11:45 postfix:loss=5.44
+2026-02-17T10:13:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 268it/7.63kit rate:66.4s/it remaining:135:50:49 elapsed:5:12:51 postfix:loss=5.42
+2026-02-17T10:14:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 269it/7.63kit rate:66.4s/it remaining:135:48:33 elapsed:5:13:58 postfix:loss=5.43
+2026-02-17T10:14:09 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 268.
+2026-02-17T10:14:09 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 268 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-268
+2026-02-17T10:14:09 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-268 for step 268
+2026-02-17T10:14:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T10:14:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T10:14:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T10:14:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T10:14:13 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T10:14:13 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-268 for step 268
+2026-02-17T10:14:13 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-258 after saving new checkpoint.
+2026-02-17T10:14:13 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-258
+2026-02-17T10:14:13 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-258
+2026-02-17T10:14:13 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T10:14:13 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-258 in 0.02 seconds
+2026-02-17T10:15:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 270it/7.63kit rate:66.5s/it remaining:135:54:25 elapsed:5:15:04 postfix:loss=5.43
+2026-02-17T10:16:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 271it/7.63kit rate:66.5s/it remaining:135:53:41 elapsed:5:16:11 postfix:loss=5.46
+2026-02-17T10:17:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 272it/7.63kit rate:66.5s/it remaining:135:51:17 elapsed:5:17:17 postfix:loss=5.46
+2026-02-17T10:18:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 273it/7.63kit rate:66.5s/it remaining:135:48:36 elapsed:5:18:24 postfix:loss=5.45
+2026-02-17T10:19:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 274it/7.63kit rate:66.4s/it remaining:135:44:45 elapsed:5:19:30 postfix:loss=5.41
+2026-02-17T10:20:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 275it/7.63kit rate:66.4s/it remaining:135:42:30 elapsed:5:20:36 postfix:loss=5.42
+2026-02-17T10:21:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 276it/7.63kit rate:66.4s/it remaining:135:41:05 elapsed:5:21:43 postfix:loss=5.42
+2026-02-17T10:23:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 277it/7.63kit rate:66.4s/it remaining:135:40:04 elapsed:5:22:49 postfix:loss=5.41
+2026-02-17T10:24:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 278it/7.63kit rate:66.4s/it remaining:135:39:24 elapsed:5:23:56 postfix:loss=5.4
+2026-02-17T10:25:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 279it/7.63kit rate:66.4s/it remaining:135:38:47 elapsed:5:25:02 postfix:loss=5.44
+2026-02-17T10:25:14 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 278.
+2026-02-17T10:25:14 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 278 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-278
+2026-02-17T10:25:14 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-278 for step 278
+2026-02-17T10:25:14 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T10:25:14 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T10:25:14 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T10:25:14 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T10:25:18 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T10:25:18 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-278 for step 278
+2026-02-17T10:25:18 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-268 after saving new checkpoint.
+2026-02-17T10:25:18 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-268
+2026-02-17T10:25:18 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-268
+2026-02-17T10:25:18 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T10:25:18 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-268 in 0.02 seconds
+2026-02-17T10:26:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 280it/7.63kit rate:66.5s/it remaining:135:48:06 elapsed:5:26:09 postfix:loss=5.4
+2026-02-17T10:27:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 281it/7.63kit rate:66.5s/it remaining:135:44:06 elapsed:5:27:15 postfix:loss=5.41
+2026-02-17T10:28:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 282it/7.63kit rate:66.5s/it remaining:135:40:59 elapsed:5:28:22 postfix:loss=5.4
+2026-02-17T10:29:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 283it/7.63kit rate:66.5s/it remaining:135:37:10 elapsed:5:29:28 postfix:loss=5.43
+2026-02-17T10:30:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 284it/7.63kit rate:66.4s/it remaining:135:34:20 elapsed:5:30:34 postfix:loss=5.44
+2026-02-17T10:31:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 285it/7.63kit rate:66.4s/it remaining:135:30:03 elapsed:5:31:41 postfix:loss=5.35
+2026-02-17T10:32:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 286it/7.63kit rate:66.4s/it remaining:135:28:44 elapsed:5:32:47 postfix:loss=5.39
+2026-02-17T10:34:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 287it/7.63kit rate:66.4s/it remaining:135:27:07 elapsed:5:33:54 postfix:loss=5.41
+2026-02-17T10:35:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 288it/7.63kit rate:66.9s/it remaining:136:21:30 elapsed:5:35:01 postfix:loss=5.44
+2026-02-17T10:36:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 289it/7.63kit rate:66.7s/it remaining:136:02:59 elapsed:5:36:08 postfix:loss=5.38
+2026-02-17T10:36:20 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 288.
+2026-02-17T10:36:20 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 288 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-288
+2026-02-17T10:36:20 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-288 for step 288
+2026-02-17T10:36:20 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T10:36:20 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T10:36:20 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T10:36:20 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T10:36:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T10:36:24 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-288 for step 288
+2026-02-17T10:36:24 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-278 after saving new checkpoint.
+2026-02-17T10:36:24 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-278
+2026-02-17T10:36:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T10:36:24 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-278
+2026-02-17T10:36:24 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-278 in 0.02 seconds
+2026-02-17T10:37:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 290it/7.63kit rate:66.7s/it remaining:135:57:37 elapsed:5:37:14 postfix:loss=5.36
+2026-02-17T10:38:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 291it/7.63kit rate:66.6s/it remaining:135:46:53 elapsed:5:38:21 postfix:loss=5.35
+2026-02-17T10:39:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 292it/7.63kit rate:66.6s/it remaining:135:40:49 elapsed:5:39:27 postfix:loss=5.36
+2026-02-17T10:40:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 293it/7.63kit rate:66.5s/it remaining:135:35:30 elapsed:5:40:34 postfix:loss=5.36
+2026-02-17T10:41:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 294it/7.63kit rate:66.5s/it remaining:135:31:38 elapsed:5:41:40 postfix:loss=5.35
+2026-02-17T10:42:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 295it/7.63kit rate:66.5s/it remaining:135:29:10 elapsed:5:42:47 postfix:loss=5.37
+2026-02-17T10:44:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 296it/7.63kit rate:66.5s/it remaining:135:25:37 elapsed:5:43:53 postfix:loss=5.39
+2026-02-17T10:45:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 297it/7.63kit rate:66.5s/it remaining:135:25:41 elapsed:5:45:00 postfix:loss=5.35
+2026-02-17T10:46:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 298it/7.63kit rate:66.5s/it remaining:135:22:49 elapsed:5:46:06 postfix:loss=5.35
+2026-02-17T10:47:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 299it/7.63kit rate:66.5s/it remaining:135:20:21 elapsed:5:47:13 postfix:loss=5.35
+2026-02-17T10:47:24 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 298.
+2026-02-17T10:47:24 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 298 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-298
+2026-02-17T10:47:24 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-298 for step 298
+2026-02-17T10:47:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T10:47:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T10:47:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T10:47:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T10:47:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T10:47:28 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-298 for step 298
+2026-02-17T10:47:28 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-288 after saving new checkpoint.
+2026-02-17T10:47:28 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-288
+2026-02-17T10:47:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T10:47:28 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-288
+2026-02-17T10:47:28 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-288 in 0.02 seconds
+2026-02-17T10:48:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 300it/7.63kit rate:66.5s/it remaining:135:25:10 elapsed:5:48:19 postfix:loss=5.34
+2026-02-17T10:49:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 301it/7.63kit rate:66.5s/it remaining:135:21:08 elapsed:5:49:26 postfix:loss=5.33
+2026-02-17T10:50:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 302it/7.63kit rate:66.5s/it remaining:135:19:13 elapsed:5:50:32 postfix:loss=5.33
+2026-02-17T10:51:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 303it/7.63kit rate:66.5s/it remaining:135:15:47 elapsed:5:51:38 postfix:loss=5.31
+2026-02-17T10:52:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 304it/7.63kit rate:66.4s/it remaining:135:13:04 elapsed:5:52:45 postfix:loss=5.31
+2026-02-17T10:54:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 305it/7.63kit rate:66.5s/it remaining:135:13:00 elapsed:5:53:51 postfix:loss=5.34
+2026-02-17T10:55:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 306it/7.63kit rate:66.4s/it remaining:135:09:55 elapsed:5:54:58 postfix:loss=5.35
+2026-02-17T10:56:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 307it/7.63kit rate:66.4s/it remaining:135:07:05 elapsed:5:56:04 postfix:loss=5.37
+2026-02-17T10:57:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 308it/7.63kit rate:66.4s/it remaining:135:05:10 elapsed:5:57:11 postfix:loss=5.35
+2026-02-17T10:58:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 309it/7.63kit rate:66.4s/it remaining:135:02:21 elapsed:5:58:17 postfix:loss=5.28
+2026-02-17T10:58:29 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 308.
+2026-02-17T10:58:29 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 308 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-308
+2026-02-17T10:58:29 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-308 for step 308
+2026-02-17T10:58:29 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T10:58:29 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T10:58:29 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T10:58:29 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T10:58:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T10:58:33 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-308 for step 308
+2026-02-17T10:58:33 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-298 after saving new checkpoint.
+2026-02-17T10:58:33 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-298
+2026-02-17T10:58:33 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-298
+2026-02-17T10:58:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T10:58:33 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-298 in 0.02 seconds
+2026-02-17T10:59:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 310it/7.63kit rate:66.5s/it remaining:135:06:54 elapsed:5:59:23 postfix:loss=5.36
+2026-02-17T11:00:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 311it/7.63kit rate:66.4s/it remaining:135:04:15 elapsed:6:00:30 postfix:loss=5.25
+2026-02-17T11:01:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 312it/7.63kit rate:66.4s/it remaining:135:03:52 elapsed:6:01:36 postfix:loss=5.31
+2026-02-17T11:02:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 313it/7.63kit rate:66.4s/it remaining:135:01:46 elapsed:6:02:43 postfix:loss=5.32
+2026-02-17T11:04:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 314it/7.63kit rate:66.5s/it remaining:135:03:27 elapsed:6:03:49 postfix:loss=5.31
+2026-02-17T11:05:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 315it/7.63kit rate:66.4s/it remaining:135:00:55 elapsed:6:04:56 postfix:loss=5.28
+2026-02-17T11:06:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 316it/7.63kit rate:66.4s/it remaining:134:58:50 elapsed:6:06:02 postfix:loss=5.28
+2026-02-17T11:07:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 317it/7.63kit rate:66.4s/it remaining:134:56:52 elapsed:6:07:09 postfix:loss=5.29
+2026-02-17T11:08:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 318it/7.63kit rate:66.4s/it remaining:134:55:22 elapsed:6:08:15 postfix:loss=5.28
+2026-02-17T11:09:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 319it/7.63kit rate:66.4s/it remaining:134:54:10 elapsed:6:09:21 postfix:loss=5.27
+2026-02-17T11:09:33 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 318.
+2026-02-17T11:09:33 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 318 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-318
+2026-02-17T11:09:33 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-318 for step 318
+2026-02-17T11:09:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T11:09:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T11:09:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T11:09:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T11:09:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T11:09:39 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-318 for step 318
+2026-02-17T11:09:39 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-308 after saving new checkpoint.
+2026-02-17T11:09:39 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-308
+2026-02-17T11:09:39 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-308
+2026-02-17T11:09:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T11:09:39 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-308 in 0.02 seconds
+2026-02-17T11:10:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 320it/7.63kit rate:67.1s/it remaining:136:13:19 elapsed:6:10:30 postfix:loss=5.26
+2026-02-17T11:11:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 321it/7.63kit rate:66.9s/it remaining:135:48:47 elapsed:6:11:36 postfix:loss=5.32
+2026-02-17T11:12:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 322it/7.63kit rate:66.8s/it remaining:135:37:06 elapsed:6:12:43 postfix:loss=5.27
+2026-02-17T11:14:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 323it/7.63kit rate:66.7s/it remaining:135:21:16 elapsed:6:13:49 postfix:loss=5.28
+2026-02-17T11:15:08 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 324it/7.63kit rate:66.6s/it remaining:135:09:56 elapsed:6:14:56 postfix:loss=5.27
+2026-02-17T11:16:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 325it/7.63kit rate:66.5s/it remaining:135:01:30 elapsed:6:16:02 postfix:loss=5.26
+2026-02-17T11:17:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 326it/7.63kit rate:66.5s/it remaining:134:54:38 elapsed:6:17:09 postfix:loss=5.27
+2026-02-17T11:18:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 327it/7.63kit rate:66.5s/it remaining:134:50:38 elapsed:6:18:15 postfix:loss=5.25
+2026-02-17T11:19:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 328it/7.63kit rate:66.5s/it remaining:134:47:20 elapsed:6:19:21 postfix:loss=5.25
+2026-02-17T11:20:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 329it/7.63kit rate:66.4s/it remaining:134:44:50 elapsed:6:20:28 postfix:loss=5.29
+2026-02-17T11:20:40 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 328.
+2026-02-17T11:20:40 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 328 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-328
+2026-02-17T11:20:40 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-328 for step 328
+2026-02-17T11:20:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-17T11:20:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-17T11:20:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-17T11:20:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-17T11:20:43 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-17T11:20:43 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-328 for step 328
+2026-02-17T11:20:43 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-318 after saving new checkpoint.
+2026-02-17T11:20:43 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-318
+2026-02-17T11:20:43 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-318
+2026-02-17T11:20:43 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-17T11:20:43 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/moe_300m_s1-f26139/checkpoints/step-318 in 0.02 seconds
+2026-02-17T11:21:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 330it/7.63kit rate:66.5s/it remaining:134:48:15 elapsed:6:21:34 postfix:loss=5.22
+2026-02-17T11:22:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 331it/7.63kit rate:66.5s/it remaining:134:48:13 elapsed:6:22:41 postfix:loss=5.25
+2026-02-17T11:23:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 332it/7.63kit rate:66.5s/it remaining:134:45:51 elapsed:6:23:47 postfix:loss=5.26
+2026-02-17T11:25:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 333it/7.63kit rate:66.5s/it remaining:134:43:02 elapsed:6:24:54 postfix:loss=5.26
+2026-02-17T11:26:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 334it/7.63kit rate:66.4s/it remaining:134:39:33 elapsed:6:26:00 postfix:loss=5.26
+2026-02-17T11:27:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 335it/7.63kit rate:66.4s/it remaining:134:38:36 elapsed:6:27:07 postfix:loss=5.24
+2026-02-17T11:28:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 336it/7.63kit rate:66.4s/it remaining:134:37:11 elapsed:6:28:13 postfix:loss=5.28
+2026-02-17T11:29:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 337it/7.63kit rate:66.4s/it remaining:134:35:30 elapsed:6:29:20 postfix:loss=5.28
+2026-02-17T11:30:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 338it/7.63kit rate:66.4s/it remaining:134:34:18 elapsed:6:30:26 postfix:loss=5.26
