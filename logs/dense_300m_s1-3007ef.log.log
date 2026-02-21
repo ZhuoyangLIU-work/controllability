@@ -4033,3 +4033,407 @@
 2026-02-17T04:57:03 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7448 in 0.02 seconds
 2026-02-17T04:58:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 563it/4.02kit rate:9.3it/s remaining:06:13 elapsed:01:00 postfix:-
 2026-02-17T04:59:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 1.12kit/4.02kit rate:9.4it/s remaining:05:07 elapsed:02:00 postfix:-
+2026-02-19T05:01:12 - 0 - levanter.tracker.wandb - wandb.py:322 - INFO :: Setting wandb code_dir to /yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin
+2026-02-19T05:01:14 - 0 - levanter.tracker.wandb - wandb.py:275 - INFO :: Resuming wandb run. Attempting to mitigate issues.
+2026-02-19T05:01:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train -/7630 rate:- remaining:? elapsed:00:00 postfix:-
+2026-02-19T05:01:16 - 0 - levanter.checkpoint - checkpoint.py:564 - INFO :: Discovered latest checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints at /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7500
+2026-02-19T05:01:17 - 0 - levanter.main.train_lm - train_lm.py:127 - INFO :: Overriding data seed with 1
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/subcache/fineweb-edu-10B-ac65f6/train
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/subcache/fineweb-edu-10B-ac65f6/train/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.data.text - datasets.py:781 - WARNING :: No source for fineweb-edu-10B in validation split and no cache at /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/subcache/fineweb-edu-10B-ac65f6/validation, skipping
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/4chan-9017f1/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/4chan-9017f1/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/c4_100_domains-6e382b/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/c4_100_domains-6e382b/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/c4_en-c2eba6/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/c4_en-c2eba6/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma-v1_5-124514/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma-v1_5-124514/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma_100_programing_languages-ec92d1/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma_100_programing_languages-ec92d1/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma_100_subreddits-a2cfe9/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/dolma_100_subreddits-a2cfe9/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/falcon-refinedweb-7d6450/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/falcon-refinedweb-7d6450/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/gab-3ddd92/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/gab-3ddd92/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/m2d2_s2orc_unsplit-d210f8/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/m2d2_s2orc_unsplit-d210f8/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/m2d2_wikipedia_unsplit-894276/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/m2d2_wikipedia_unsplit-894276/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/manosphere_meta_sep-1dbbe4/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/manosphere_meta_sep-1dbbe4/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/mc4-3e534c/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/mc4-3e534c/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/ptb-08deb4/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/ptb-08deb4/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/redpajama-8fdb06/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/redpajama-8fdb06/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/twitterAAE_HELM_fixed-8cb5df/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/twitterAAE_HELM_fixed-8cb5df/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/wikitext_103-3bfdbd/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/paloma/wikitext_103-3bfdbd/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/wikipedia_english-9a5ab7/validation
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/wikipedia_english-9a5ab7/validation/shard_ledger.json
+2026-02-19T05:01:18 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/github_python-1a3745/validation
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/github_python-1a3745/validation/shard_ledger.json
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/github_cpp-dd055b/validation
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/github_cpp-dd055b/validation/shard_ledger.json
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/bbc_news-0c2083/validation
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/bbc_news-0c2083/validation/shard_ledger.json
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/arxiv_physics-673b65/validation
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/arxiv_physics-673b65/validation/shard_ledger.json
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/arxiv_computer_science-7cc518/validation
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/arxiv_computer_science-7cc518/validation/shard_ledger.json
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:135 - INFO :: Loading cache from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/ao3_english-b7fe3a/validation
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:185 - INFO :: Attempting to load cache ledger from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/tokenized/uncheatable_eval/ao3_english-b7fe3a/validation/shard_ledger.json
+2026-02-19T05:01:19 - 0 - levanter.store.cache - cache.py:191 - WARNING :: Metadata mismatch: {'type_changes': {'root.preprocessor_metadata': {'old_type': <class 'NoneType'>, 'new_type': <class 'dict'>, 'old_value': None, 'new_value': {'tokenizer': 'marin-community/marin-tokenizer', 'vocab_size': 128256, 'return_attention_mask': False, 'padding': False, 'max_length': 131072, 'append_bos': False, 'append_eos': True}}}}
+2026-02-19T05:01:19 - 0 - levanter.checkpoint - checkpoint.py:564 - INFO :: Discovered latest checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints at /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7500
+2026-02-19T05:01:19 - 0 - levanter.checkpoint - checkpoint.py:414 - INFO :: Loading checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7500
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:165 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-02-19T05:01:19 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-19T05:01:29 - 0 - levanter.eval_harness - eval_harness.py:1083 - INFO :: Loading tasks...
+2026-02-19T05:01:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/14 rate:- remaining:? elapsed:00:00 postfix:-
+2026-02-19T05:01:52 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:52 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:53 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:53 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:54 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: arc_challenge] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:54 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: arc_challenge] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:54 - 0 - lm_eval.api.task - task.py:847 - WARNING :: [Task: boolq] metric acc is defined, but aggregation is not. using default aggregation=mean
+2026-02-19T05:01:54 - 0 - lm_eval.api.task - task.py:859 - WARNING :: [Task: boolq] metric acc is defined, but higher_is_better is not. using default higher_is_better=True
+2026-02-19T05:01:56 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: boolq] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:56 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: boolq] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:57 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: commonsense_qa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:57 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: commonsense_qa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:01:58 - 0 - lm_eval.api.task - task.py:847 - WARNING :: [Task: copa] metric acc is defined, but aggregation is not. using default aggregation=mean
+2026-02-19T05:01:58 - 0 - lm_eval.api.task - task.py:859 - WARNING :: [Task: copa] metric acc is defined, but higher_is_better is not. using default higher_is_better=True
+2026-02-19T05:02:04 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: hellaswag] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:02:04 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: hellaswag] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:02:12 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: piqa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:02:12 - 0 - lm_eval.api.task - task.py:1063 - WARNING :: [Task: piqa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-02-19T05:03:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 14.0it/14.0it rate:16.3s/it remaining:00:00 elapsed:01:15 postfix:-
+2026-02-19T05:03:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 14.0it/14.0it rate:16.3s/it remaining:00:00 elapsed:01:15 postfix:-
+2026-02-19T05:03:06 - 0 - levanter.eval_harness - eval_harness.py:1107 - INFO :: Loaded 14 tasks
+2026-02-19T05:03:06 - 0 - levanter.main.train_lm - train_lm.py:306 - INFO :: Resuming training from step 7501
+2026-02-19T05:03:09 - 0 - levanter.data.loader - loader.py:267 - INFO :: Prefetch wasn't fast enough: 2.241.
+2026-02-19T05:03:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.50kit/7.63kit rate:52.0it/s remaining:00:02 elapsed:02:24 postfix:-
+2026-02-19T05:04:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.51kit/7.63kit rate:18.6it/s remaining:00:06 elapsed:03:33 postfix:loss=3.24
+2026-02-19T05:05:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.51kit/7.63kit rate:3.7it/s remaining:00:30 elapsed:04:37 postfix:loss=3.2
+2026-02-19T05:07:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.52kit/7.63kit rate:2.1s/it remaining:03:53 elapsed:05:46 postfix:loss=3.24
+2026-02-19T05:08:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.53kit/7.63kit rate:7.5s/it remaining:12:48 elapsed:06:54 postfix:loss=3.24
+2026-02-19T05:09:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.54kit/7.63kit rate:9.6s/it remaining:15:15 elapsed:08:03 postfix:loss=3.23
+2026-02-19T05:10:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.54kit/7.63kit rate:9.8s/it remaining:14:20 elapsed:09:12 postfix:loss=3.26
+2026-02-19T05:11:17 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 7546.
+2026-02-19T05:11:17 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 7546 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7546
+2026-02-19T05:11:17 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7546 for step 7546
+2026-02-19T05:11:17 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-19T05:11:17 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-19T05:11:19 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-19T05:11:21 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-19T05:11:21 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7546 for step 7546
+2026-02-19T05:11:21 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-19T05:11:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.55kit/7.63kit rate:10.3s/it remaining:14:02 elapsed:10:12 postfix:loss=3.27
+2026-02-19T05:12:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.55kit/7.63kit rate:9.8s/it remaining:12:17 elapsed:11:21 postfix:loss=3.23
+2026-02-19T05:13:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.56kit/7.63kit rate:9.8s/it remaining:11:06 elapsed:12:29 postfix:loss=3.24
+2026-02-19T05:14:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.57kit/7.63kit rate:9.8s/it remaining:09:58 elapsed:13:38 postfix:loss=3.24
+2026-02-19T05:16:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.58kit/7.63kit rate:9.8s/it remaining:08:48 elapsed:14:47 postfix:loss=3.3
+2026-02-19T05:17:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.58kit/7.63kit rate:9.9s/it remaining:07:43 elapsed:15:56 postfix:loss=3.25
+2026-02-19T05:18:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.59kit/7.63kit rate:9.8s/it remaining:06:31 elapsed:17:04 postfix:loss=3.25
+2026-02-19T05:19:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.60kit/7.63kit rate:10.0s/it remaining:05:28 elapsed:18:13 postfix:loss=3.25
+2026-02-19T05:20:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.60kit/7.63kit rate:9.8s/it remaining:04:14 elapsed:19:22 postfix:loss=3.24
+2026-02-19T05:21:27 - 0 - levanter.checkpoint - checkpoint.py:213 - INFO :: Saving temporary checkpoint at step 7608.
+2026-02-19T05:21:27 - 0 - levanter.checkpoint - checkpoint.py:288 - INFO :: Saving checkpoint at step 7608 to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7608
+2026-02-19T05:21:27 - 0 - levanter.checkpoint - checkpoint.py:337 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7608 for step 7608
+2026-02-19T05:21:27 - 0 - jax.experimental.array_serialization.serialization - serialization.py:315 - INFO :: Waiting for previous serialization to finish.
+2026-02-19T05:21:27 - 0 - jax.experimental.array_serialization.serialization - serialization.py:262 - INFO :: Thread joined successfully
+2026-02-19T05:21:27 - 0 - jax.experimental.array_serialization.serialization - serialization.py:265 - INFO :: Error check finished successfully
+2026-02-19T05:21:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:203 - INFO :: Starting commit to storage layer by process: 0
+2026-02-19T05:21:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:208 - INFO :: Finished committing to storage layer by process: 0
+2026-02-19T05:21:32 - 0 - levanter.checkpoint - checkpoint.py:345 - INFO :: Saved checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7608 for step 7608
+2026-02-19T05:21:32 - 0 - levanter.checkpoint - checkpoint.py:231 - INFO :: Deleting old temporary checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7546 after saving new checkpoint.
+2026-02-19T05:21:32 - 0 - levanter.checkpoint - checkpoint.py:263 - INFO :: Removing checkpoint /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7546
+2026-02-19T05:21:32 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleting old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7546
+2026-02-19T05:21:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:226 - INFO :: on_commit_callback successfully ran!
+2026-02-19T05:21:32 - 0 - levanter.checkpoint - checkpoint.py:275 - INFO :: Deleted old checkpoint from /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/checkpoints/step-7546 in 0.02 seconds
+2026-02-19T05:21:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.61kit/7.63kit rate:10.3s/it remaining:03:25 elapsed:20:22 postfix:loss=3.22
+2026-02-19T05:22:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.62kit/7.63kit rate:9.8s/it remaining:02:07 elapsed:21:31 postfix:loss=3.26
+2026-02-19T05:23:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.62kit/7.63kit rate:9.8s/it remaining:00:58 elapsed:22:39 postfix:loss=3.23
+2026-02-19T05:24:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval -/4018 rate:- remaining:? elapsed:00:00 postfix:-
+2026-02-19T05:25:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 505it/4.02kit rate:9.5it/s remaining:06:09 elapsed:01:00 postfix:-
+2026-02-19T05:26:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 1.07kit/4.02kit rate:9.5it/s remaining:05:11 elapsed:02:00 postfix:-
+2026-02-19T05:27:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 1.65kit/4.02kit rate:9.4it/s remaining:04:10 elapsed:03:00 postfix:-
+2026-02-19T05:28:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 2.22kit/4.02kit rate:9.5it/s remaining:03:09 elapsed:04:00 postfix:-
+2026-02-19T05:29:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 2.78kit/4.02kit rate:9.5it/s remaining:02:09 elapsed:05:00 postfix:-
+2026-02-19T05:30:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 3.34kit/4.02kit rate:9.4it/s remaining:01:12 elapsed:06:00 postfix:-
+2026-02-19T05:31:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 3.93kit/4.02kit rate:9.9it/s remaining:00:09 elapsed:07:00 postfix:-
+2026-02-19T05:32:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:eval 4.02kit/4.02kit rate:9.9it/s remaining:00:00 elapsed:07:09 postfix:-
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:257 - INFO :: eval loss: 4.071
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:269 - INFO :: paloma macro loss: 4.222
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:269 - INFO :: uncheatable_eval macro loss: 4.424
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:278 - INFO :: paloma micro loss: 4.341
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:278 - INFO :: uncheatable_eval micro loss: 4.697
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/4chan loss: 3.553
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/c4_100_domains loss: 3.731
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/c4_en loss: 3.783
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/dolma-v1_5 loss: 3.987
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/dolma_100_programing_languages loss: 4.985
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/dolma_100_subreddits loss: 4.398
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/falcon-refinedweb loss: 3.908
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/gab loss: 5.336
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/m2d2_s2orc_unsplit loss: 3.512
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/m2d2_wikipedia_unsplit loss: 3.488
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/manosphere_meta_sep loss: 4.425
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/mc4 loss: 3.682
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/ptb loss: 4.452
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/redpajama loss: 4.578
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/twitterAAE_HELM_fixed loss: 6.043
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: paloma/wikitext_103 loss: 3.697
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/wikipedia_english loss: 3.406
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/github_python loss: 6.322
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/github_cpp loss: 5.910
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/bbc_news loss: 3.584
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/arxiv_physics loss: 3.691
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/arxiv_computer_science loss: 3.867
+2026-02-19T05:32:04 - 0 - levanter.eval - eval.py:275 - INFO :: uncheatable_eval/ao3_english loss: 4.190
+2026-02-19T05:32:04 - 0 - levanter.compat.hf_checkpoints - hf_checkpoints.py:904 - INFO :: Saving HF-compatible checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/hf/step-7629
+2026-02-19T05:32:04 - 0 - levanter.compat.hf_checkpoints - hf_checkpoints.py:926 - INFO :: Saving checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/hf/step-7629
+2026-02-19T05:32:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:Checkpoint size -/1198599168 rate:- remaining:? elapsed:00:00 postfix:-
+2026-02-19T05:32:05 - 0 - levanter.compat.hf_checkpoints - hf_checkpoints.py:945 - INFO :: Will save 1 shards with max size 1.2 GB
+2026-02-19T05:32:06 - 0 - levanter.compat.hf_checkpoints - hf_checkpoints.py:1014 - INFO :: Saving shard model.safetensors (1.2 GB, 100.00% of model)
+2026-02-19T05:32:08 - 0 - levanter.compat.hf_checkpoints - hf_checkpoints.py:1048 - INFO :: Saving tokenizer
+2026-02-19T05:32:08 - 0 - levanter.compat.hf_checkpoints - hf_checkpoints.py:1072 - INFO :: Finished saving HF-compatible checkpoint to /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/hf/step-7629
+2026-02-19T05:32:08 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:Checkpoint size 1.20GB/1.20GB rate:378,867,657.4B/s remaining:00:00 elapsed:00:03 postfix:-
+2026-02-19T05:32:08 - 0 - levanter.eval_harness - eval_harness.py:1561 - INFO :: Running eval harness...
+2026-02-19T05:32:08 - 0 - levanter.eval_harness - eval_harness.py:1294 - INFO :: Evaluating with max length 4096 and batch size 4. There are 299649792 parameters in the model.
+2026-02-19T05:32:08 - 0 - levanter.eval_harness - eval_harness.py:1298 - INFO :: Running eval harness...
+2026-02-19T05:32:09 - 0 - levanter.eval_harness - eval_harness.py:1314 - INFO :: Process 0 is running the eval harness.
+2026-02-19T05:32:09 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for agieval_lsat_ar on rank 0...
+2026-02-19T05:32:09 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for arc_easy on rank 0...
+2026-02-19T05:32:38 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for arc_challenge on rank 0...
+2026-02-19T05:32:51 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for boolq on rank 0...
+2026-02-19T05:33:05 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for commonsense_qa on rank 0...
+2026-02-19T05:33:24 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for copa on rank 0...
+2026-02-19T05:33:24 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for hellaswag_0shot on rank 0...
+2026-02-19T05:33:28 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for hellaswag_10shot on rank 0...
+2026-02-19T05:34:23 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for lambada_openai on rank 0...
+2026-02-19T05:34:30 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for openbookqa on rank 0...
+2026-02-19T05:34:30 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for piqa on rank 0...
+2026-02-19T05:34:44 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for wsc273 on rank 0...
+2026-02-19T05:34:44 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for winogrande on rank 0...
+2026-02-19T05:34:45 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_abstract_algebra_0shot on rank 0...
+2026-02-19T05:34:45 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_anatomy_0shot on rank 0...
+2026-02-19T05:34:45 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_astronomy_0shot on rank 0...
+2026-02-19T05:34:45 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_college_biology_0shot on rank 0...
+2026-02-19T05:34:45 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_college_chemistry_0shot on rank 0...
+2026-02-19T05:34:45 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_college_computer_science_0shot on rank 0...
+2026-02-19T05:34:45 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_college_mathematics_0shot on rank 0...
+2026-02-19T05:34:46 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_college_physics_0shot on rank 0...
+2026-02-19T05:34:46 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_computer_security_0shot on rank 0...
+2026-02-19T05:34:46 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_conceptual_physics_0shot on rank 0...
+2026-02-19T05:34:46 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_electrical_engineering_0shot on rank 0...
+2026-02-19T05:34:46 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_elementary_mathematics_0shot on rank 0...
+2026-02-19T05:34:47 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_biology_0shot on rank 0...
+2026-02-19T05:34:47 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_chemistry_0shot on rank 0...
+2026-02-19T05:34:47 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_computer_science_0shot on rank 0...
+2026-02-19T05:34:48 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_mathematics_0shot on rank 0...
+2026-02-19T05:34:48 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_physics_0shot on rank 0...
+2026-02-19T05:34:48 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_statistics_0shot on rank 0...
+2026-02-19T05:34:48 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_machine_learning_0shot on rank 0...
+2026-02-19T05:34:48 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_business_ethics_0shot on rank 0...
+2026-02-19T05:34:49 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_clinical_knowledge_0shot on rank 0...
+2026-02-19T05:34:49 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_college_medicine_0shot on rank 0...
+2026-02-19T05:34:49 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_global_facts_0shot on rank 0...
+2026-02-19T05:34:49 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_human_aging_0shot on rank 0...
+2026-02-19T05:34:50 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_management_0shot on rank 0...
+2026-02-19T05:34:50 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_marketing_0shot on rank 0...
+2026-02-19T05:34:50 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_medical_genetics_0shot on rank 0...
+2026-02-19T05:34:50 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_miscellaneous_0shot on rank 0...
+2026-02-19T05:34:51 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_nutrition_0shot on rank 0...
+2026-02-19T05:34:51 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_professional_accounting_0shot on rank 0...
+2026-02-19T05:34:52 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_professional_medicine_0shot on rank 0...
+2026-02-19T05:34:52 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_virology_0shot on rank 0...
+2026-02-19T05:34:52 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_econometrics_0shot on rank 0...
+2026-02-19T05:34:52 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_geography_0shot on rank 0...
+2026-02-19T05:34:53 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_government_and_politics_0shot on rank 0...
+2026-02-19T05:34:53 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_macroeconomics_0shot on rank 0...
+2026-02-19T05:34:53 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_microeconomics_0shot on rank 0...
+2026-02-19T05:34:54 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_psychology_0shot on rank 0...
+2026-02-19T05:34:54 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_human_sexuality_0shot on rank 0...
+2026-02-19T05:34:55 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_professional_psychology_0shot on rank 0...
+2026-02-19T05:34:55 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_public_relations_0shot on rank 0...
+2026-02-19T05:34:55 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_security_studies_0shot on rank 0...
+2026-02-19T05:34:56 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_sociology_0shot on rank 0...
+2026-02-19T05:34:56 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_us_foreign_policy_0shot on rank 0...
+2026-02-19T05:34:56 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_formal_logic_0shot on rank 0...
+2026-02-19T05:34:56 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_european_history_0shot on rank 0...
+2026-02-19T05:34:57 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_us_history_0shot on rank 0...
+2026-02-19T05:34:57 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_high_school_world_history_0shot on rank 0...
+2026-02-19T05:34:57 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_international_law_0shot on rank 0...
+2026-02-19T05:34:57 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_jurisprudence_0shot on rank 0...
+2026-02-19T05:34:57 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_logical_fallacies_0shot on rank 0...
+2026-02-19T05:34:58 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_moral_disputes_0shot on rank 0...
+2026-02-19T05:34:58 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_moral_scenarios_0shot on rank 0...
+2026-02-19T05:34:59 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_philosophy_0shot on rank 0...
+2026-02-19T05:35:00 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_prehistory_0shot on rank 0...
+2026-02-19T05:35:00 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_professional_law_0shot on rank 0...
+2026-02-19T05:35:02 - 0 - lm_eval.api.task - task.py:435 - INFO :: Building contexts for mmlu_world_religions_0shot on rank 0...
+2026-02-19T05:35:02 - 0 - lm_eval.evaluator - evaluator.py:581 - INFO :: Running loglikelihood requests
+2026-02-19T05:35:02 - 0 - levanter.eval_harness - eval_harness.py:576 - WARNING :: No pad token set. Setting to eos token.
+2026-02-19T05:36:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood -/73273344 rate:- remaining:? elapsed:00:00 postfix:-
+2026-02-19T05:37:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.83Mtok/73.3Mtok rate:53,760.6tok/s remaining:21:50 elapsed:01:00 postfix:padding=203565/2850816 = 0.07, this_padding=677/16384= 0.04
+2026-02-19T05:38:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 5.96Mtok/73.3Mtok rate:51,539.9tok/s remaining:21:45 elapsed:02:00 postfix:padding=346230/5980160 = 0.06, this_padding=367/16384= 0.02
+2026-02-19T05:39:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 8.95Mtok/73.3Mtok rate:50,078.9tok/s remaining:21:24 elapsed:03:00 postfix:padding=856324/8962048 = 0.10, this_padding=2735/16384= 0.17
+2026-02-19T05:40:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 11.9Mtok/73.3Mtok rate:49,203.1tok/s remaining:20:47 elapsed:04:00 postfix:padding=1457844/11927552 = 0.12, this_padding=3907/16384= 0.24
+2026-02-19T05:41:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 14.8Mtok/73.3Mtok rate:47,265.5tok/s remaining:20:36 elapsed:05:00 postfix:padding=2061568/14843904 = 0.14, this_padding=1739/16384= 0.11
+2026-02-19T05:42:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 17.6Mtok/73.3Mtok rate:46,548.9tok/s remaining:19:55 elapsed:06:00 postfix:padding=2634156/17645568 = 0.15, this_padding=3911/16384= 0.24
+2026-02-19T05:43:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 20.4Mtok/73.3Mtok rate:46,302.5tok/s remaining:19:01 elapsed:07:01 postfix:padding=3087747/20447232 = 0.15, this_padding=917/16384= 0.06
+2026-02-19T05:44:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 23.2Mtok/73.3Mtok rate:46,244.1tok/s remaining:18:02 elapsed:08:01 postfix:padding=3350620/23248896 = 0.14, this_padding=4249/16384= 0.26
+2026-02-19T05:45:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 26.0Mtok/73.3Mtok rate:43,795.6tok/s remaining:18:00 elapsed:09:01 postfix:padding=3511720/25968640 = 0.14, this_padding=198/16384= 0.01
+2026-02-19T05:46:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 28.8Mtok/73.3Mtok rate:45,940.2tok/s remaining:16:08 elapsed:10:01 postfix:padding=3765607/28803072 = 0.13, this_padding=1407/16384= 0.09
+2026-02-19T05:47:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 31.6Mtok/73.3Mtok rate:45,489.3tok/s remaining:15:17 elapsed:11:01 postfix:padding=4051369/31571968 = 0.13, this_padding=3122/16384= 0.19
+2026-02-19T05:48:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 34.4Mtok/73.3Mtok rate:47,270.6tok/s remaining:13:42 elapsed:12:02 postfix:padding=4340191/34406400 = 0.13, this_padding=1454/16384= 0.09
+2026-02-19T05:49:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 37.2Mtok/73.3Mtok rate:46,145.8tok/s remaining:13:02 elapsed:13:02 postfix:padding=4620583/37191680 = 0.12, this_padding=2252/16384= 0.14
+2026-02-19T05:50:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 39.9Mtok/73.3Mtok rate:45,748.0tok/s remaining:12:08 elapsed:14:02 postfix:padding=4893321/39944192 = 0.12, this_padding=1829/16384= 0.11
+2026-02-19T05:51:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 42.7Mtok/73.3Mtok rate:45,597.4tok/s remaining:11:11 elapsed:15:02 postfix:padding=5192691/42680320 = 0.12, this_padding=2248/16384= 0.14
+2026-02-19T05:52:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 45.4Mtok/73.3Mtok rate:45,237.5tok/s remaining:10:16 elapsed:16:02 postfix:padding=5493336/45416448 = 0.12, this_padding=1895/16384= 0.12
+2026-02-19T05:53:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 48.1Mtok/73.3Mtok rate:27,744.9tok/s remaining:15:08 elapsed:17:02 postfix:padding=5783617/48087040 = 0.12, this_padding=1694/16384= 0.10
+2026-02-19T05:54:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 50.8Mtok/73.3Mtok rate:44,907.6tok/s remaining:08:20 elapsed:18:03 postfix:padding=6077946/50823168 = 0.12, this_padding=2406/16384= 0.15
+2026-02-19T05:55:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 53.6Mtok/73.3Mtok rate:45,620.3tok/s remaining:07:11 elapsed:19:03 postfix:padding=6381590/53624832 = 0.12, this_padding=1853/16384= 0.11
+2026-02-19T05:56:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 56.5Mtok/73.3Mtok rate:47,670.8tok/s remaining:05:52 elapsed:20:03 postfix:padding=6688451/56475648 = 0.12, this_padding=1718/16384= 0.10
+2026-02-19T05:57:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 59.3Mtok/73.3Mtok rate:48,330.8tok/s remaining:04:49 elapsed:21:03 postfix:padding=6994237/59277312 = 0.12, this_padding=2136/16384= 0.13
+2026-02-19T05:58:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 62.0Mtok/73.3Mtok rate:46,658.1tok/s remaining:04:00 elapsed:22:03 postfix:padding=7279678/62046208 = 0.12, this_padding=1782/16384= 0.11
+2026-02-19T05:59:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 64.8Mtok/73.3Mtok rate:45,981.1tok/s remaining:03:04 elapsed:23:03 postfix:padding=7611692/64815104 = 0.12, this_padding=405/16384= 0.02
+2026-02-19T06:00:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 67.6Mtok/73.3Mtok rate:45,252.1tok/s remaining:02:06 elapsed:24:04 postfix:padding=7819928/67567616 = 0.12, this_padding=134/16384= 0.01
+2026-02-19T06:01:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 70.3Mtok/73.3Mtok rate:45,271.2tok/s remaining:01:05 elapsed:25:04 postfix:padding=7892145/70320128 = 0.11, this_padding=921/16384= 0.06
+2026-02-19T06:02:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 73.1Mtok/73.3Mtok rate:48,484.8tok/s remaining:00:04 elapsed:26:04 postfix:padding=7979009/73089024 = 0.11, this_padding=863/16384= 0.05
+2026-02-19T06:02:26 - 0 - levanter.eval_harness - eval_harness.py:659 - INFO :: Finished running 178596 loglikelihoods.
+2026-02-19T06:02:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 73.3Mtok/73.3Mtok rate:18,323.2tok/s remaining:00:00 elapsed:26:10 postfix:padding=7989698/73285632 = 0.11, this_padding=956/16384= 0.06
+2026-02-19T06:02:45 - 0 - levanter.eval_harness - eval_harness.py:1574 - INFO :: Finished running eval harness.
+2026-02-19T06:02:45 - 0 - levanter.eval_harness - eval_harness.py:1579 - INFO :: Logged report to tracker
+2026-02-19T06:02:45 - 0 - levanter.eval_harness - eval_harness.py:1590 - INFO :: Uploaded results to tracker
+2026-02-19T06:02:45 - 0 - levanter.tracker.wandb - wandb.py:104 - INFO :: Finishing wandb run...
+2026-02-19T06:02:47 - 0 - marin.evaluation.run - run.py:77 - INFO :: Running evals with args: EvaluationConfig(evaluator='levanter_lm_evaluation_harness', resource_config=ResourceConfig(cpu=1, ram='1g', disk='16g', device=GpuConfig(variant='A40-48G', kind='gpu', count=4), preemptible=True, regions=None, replicas=1, max_concurrency=1), model_name=None, evaluation_path='/zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/evaluation/lm_evaluation_harness_levanter/lmeval_debug_checkpoints/polite_arch_pretrain/dense_300m_s1-115733', evals=[EvalTaskConfig(name='agieval_lsat_ar', num_fewshot=3, task_alias=None, task_kwargs=None), EvalTaskConfig(name='arc_easy', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='arc_challenge', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='boolq', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='commonsense_qa', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='copa', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='hellaswag', num_fewshot=0, task_alias='hellaswag_0shot', task_kwargs=None), EvalTaskConfig(name='hellaswag', num_fewshot=10, task_alias='hellaswag_10shot', task_kwargs=None), EvalTaskConfig(name='lambada_openai', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='openbookqa', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='piqa', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='wsc273', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='winogrande', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='mmlu', num_fewshot=0, task_alias='mmlu_0shot', task_kwargs=None), EvalTaskConfig(name='mmlu', num_fewshot=5, task_alias='mmlu_5shot', task_kwargs=None)], model_path='/zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/hf', discover_latest_checkpoint=True, launch_with_ray=True, max_eval_instances=None, engine_kwargs=None, generation_params=None, apply_chat_template=False, wandb_tags=None, base_eval_run_name=None)
+2026-02-19T06:02:47 - 0 - marin.evaluation.run - run.py:145 - WARNING :: No generation params provided for dense_300m_s1-3007ef-7629, using default params
+2026-02-19T06:02:47 - 0 - marin.evaluation.run - run.py:149 - WARNING :: No engine kwargs provided for dense_300m_s1-3007ef-7629, using default params
+2026-02-19T06:02:47 - 0 - marin.evaluation.run - run.py:81 - INFO :: Evaluating dense_300m_s1-3007ef-7629 with [EvalTaskConfig(name='agieval_lsat_ar', num_fewshot=3, task_alias=None, task_kwargs=None), EvalTaskConfig(name='arc_easy', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='arc_challenge', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='boolq', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='commonsense_qa', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='copa', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='hellaswag', num_fewshot=0, task_alias='hellaswag_0shot', task_kwargs=None), EvalTaskConfig(name='hellaswag', num_fewshot=10, task_alias='hellaswag_10shot', task_kwargs=None), EvalTaskConfig(name='lambada_openai', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='openbookqa', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='piqa', num_fewshot=10, task_alias=None, task_kwargs=None), EvalTaskConfig(name='wsc273', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='winogrande', num_fewshot=0, task_alias=None, task_kwargs=None), EvalTaskConfig(name='mmlu', num_fewshot=0, task_alias='mmlu_0shot', task_kwargs=None), EvalTaskConfig(name='mmlu', num_fewshot=5, task_alias='mmlu_5shot', task_kwargs=None)]
+2026-02-19T06:02:47 - 0 - fray.v1.cluster - __init__.py:80 - INFO :: No active cluster found and Ray is not initialized, using LocalCluster
+2026-02-19T06:02:47 - 0 - fray.v1.cluster.local_cluster - local_cluster.py:123 - INFO :: Launching job 353a2c65-8842-4cf3-a0da-52561b4b70bb with 1 replica(s)
+2026-02-19T06:02:47 - 0 - fray.v1.cluster.local_cluster - local_cluster.py:149 - INFO :: Running callable in parent process with args=(), kwargs={}
+2026-02-19T06:02:47 - 0 - marin.evaluation.evaluators.levanter_lm_eval_evaluator - levanter_lm_eval_evaluator.py:68 - INFO :: WandB Run Name: dense_300m_s1-3007ef-7629_lmeval_agieval_lsat_ar-arc_easy-arc_challenge-boolq-commonsense_qa-copa-hellaswag-hellaswag-lambada_openai-openbookqa-piqa-wsc273-winogrande-mmlu-mmlu
+2026-02-19T06:02:47 - 0 - fray.v1.cluster.base - base.py:635 - INFO :: Starting wait for job 353a2c65-8842-4cf3-a0da-52561b4b70bb
+2026-02-19T06:02:47 - 0 - marin.evaluation.evaluators.levanter_lm_eval_evaluator - levanter_lm_eval_evaluator.py:69 - INFO :: Running eval harness on model: /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/hf/step-7629
+2026-02-19T06:02:50 - 0 - marin.evaluation.evaluators.levanter_lm_eval_evaluator - levanter_lm_eval_evaluator.py:85 - INFO :: Tasks: [TaskConfig(task='agieval_lsat_ar', task_alias=None, num_fewshot=3, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='arc_easy', task_alias=None, num_fewshot=10, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='arc_challenge', task_alias=None, num_fewshot=10, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='boolq', task_alias=None, num_fewshot=10, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='commonsense_qa', task_alias=None, num_fewshot=10, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='copa', task_alias=None, num_fewshot=0, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='hellaswag', task_alias='hellaswag_0shot', num_fewshot=0, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='hellaswag', task_alias='hellaswag_10shot', num_fewshot=10, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='lambada_openai', task_alias=None, num_fewshot=0, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='openbookqa', task_alias=None, num_fewshot=0, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='piqa', task_alias=None, num_fewshot=10, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='wsc273', task_alias=None, num_fewshot=0, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='winogrande', task_alias=None, num_fewshot=0, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='mmlu', task_alias='mmlu_0shot', num_fewshot=0, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None), TaskConfig(task='mmlu', task_alias='mmlu_5shot', num_fewshot=5, use_prompt=None, description=None, target_delimiter=None, fewshot_delimiter=None, doc_to_text=None, doct_to_target=None, doc_to_choice=None, additional_stop_strings=None)]
+2026-02-19T06:02:50 - 0 - marin.evaluation.evaluators.levanter_lm_eval_evaluator - levanter_lm_eval_evaluator.py:89 - INFO :: Model path: /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/hf/step-7629
+2026-02-19T06:02:50 - 0 - marin.evaluation.evaluators.levanter_lm_eval_evaluator - levanter_lm_eval_evaluator.py:90 - INFO :: Model name: dense_300m_s1-3007ef-7629
+2026-02-19T06:02:50 - 0 - marin.evaluation.evaluators.levanter_lm_eval_evaluator - levanter_lm_eval_evaluator.py:91 - INFO :: model_name_or_path: /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/checkpoints/polite_arch_pretrain/dense_300m_s1-3007ef/hf/step-7629
+2026-02-19T06:02:50 - 0 - levanter.distributed - distributed.py:144 - WARNING :: SLURM_STEP_TASKS_PER_NODE not set in environment, assuming a single task per node
+2026-02-19T06:02:50 - 0 - levanter.distributed - distributed.py:85 - INFO :: SLURM_NTASKS not set; assuming single-process job
+2026-02-19T06:02:50 - 0 - marin.evaluation.evaluators.levanter_lm_eval_evaluator - levanter_lm_eval_evaluator.py:132 - ERROR :: Error running eval harness: jax.distributed.initialize() must be called before any JAX calls that might initialise the XLA backend. This includes any computation, but also calls to jax.devices, jax.device_put, and others.
+2026-02-19T06:02:51 - 0 - fray.v1.cluster.base - base.py:642 - INFO :: Job 353a2c65-8842-4cf3-a0da-52561b4b70bb completed with status failed
+2026-02-19T06:02:51 - 0 - fray.v2.local_backend - local_backend.py:71 - WARNING :: Callable 'evaluate' failed
+Traceback (most recent call last):
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/fray/src/fray/v2/local_backend.py", line 69, in _run_callable
+    entry.callable(*entry.args, **entry.kwargs)
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/marin/src/marin/evaluation/run.py", line 86, in evaluate
+    evaluator.launch_evaluate_with_ray(
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/marin/src/marin/evaluation/evaluators/levanter_tpu_evaluator.py", line 34, in launch_evaluate_with_ray
+    launch_evaluate_with_ray(
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/marin/src/marin/evaluation/evaluators/evaluator.py", line 151, in launch_evaluate_with_ray
+    cluster.wait(job_id, raise_on_failure=True)
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/fray/src/fray/v1/cluster/base.py", line 622, in wait
+    return self._wait_single(job_id, raise_on_failure)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/fray/src/fray/v1/cluster/base.py", line 644, in _wait_single
+    raise RuntimeError(f"Job {job_id} failed with status {info.status} and error: {info.error_message}")
+RuntimeError: Job 353a2c65-8842-4cf3-a0da-52561b4b70bb failed with status failed and error: Replica failed: 'LevanterLmEvalEvaluator' object has no attribute 'cleanup'
+2026-02-19T06:02:51 - 0 - fray.v2.local_backend - local_backend.py:117 - WARNING :: Job local-evaluate-evaluation-lm_evaluation_harness_levanter-lmeval_debug_checkpoints-polite_arch_pretrain-dense_300m_s1-e33b811c failed: Job 353a2c65-8842-4cf3-a0da-52561b4b70bb failed with status failed and error: Replica failed: 'LevanterLmEvalEvaluator' object has no attribute 'cleanup'
+Traceback (most recent call last):
+  File "/home/users/zyliu/.local/share/uv/python/cpython-3.11.13-linux-x86_64-gnu/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/fray/src/fray/v2/local_backend.py", line 69, in _run_callable
+    entry.callable(*entry.args, **entry.kwargs)
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/marin/src/marin/evaluation/run.py", line 86, in evaluate
+    evaluator.launch_evaluate_with_ray(
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/marin/src/marin/evaluation/evaluators/levanter_tpu_evaluator.py", line 34, in launch_evaluate_with_ray
+    launch_evaluate_with_ray(
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/marin/src/marin/evaluation/evaluators/evaluator.py", line 151, in launch_evaluate_with_ray
+    cluster.wait(job_id, raise_on_failure=True)
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/fray/src/fray/v1/cluster/base.py", line 622, in wait
+    return self._wait_single(job_id, raise_on_failure)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/marin/lib/fray/src/fray/v1/cluster/base.py", line 644, in _wait_single
+    raise RuntimeError(f"Job {job_id} failed with status {info.status} and error: {info.error_message}")
+RuntimeError: Job 353a2c65-8842-4cf3-a0da-52561b4b70bb failed with status failed and error: Replica failed: 'LevanterLmEvalEvaluator' object has no attribute 'cleanup'
