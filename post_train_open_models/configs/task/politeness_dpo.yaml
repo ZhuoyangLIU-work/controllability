@@ -1,0 +1,9 @@
+name: politeness
+type: dpo
+max_seq_len: 512
+primary_metric: "eval/politeness_score"
+data:
+  enron_high_min_score: 0.7
+  enron_low_max_score: 0.3
+  similarity_threshold: 0.6
+  val_split: 0.1

@@ -1,0 +1,10 @@
+name: recommendation
+type: sft
+max_seq_len: 1024
+primary_metric: "eval/rec_accuracy"
+data:
+  dataset: "amazon_reviews_movies_tv"
+  train_samples: 10000
+  test_samples: 1000
+  k_neg: 9
+  val_split: 0.1

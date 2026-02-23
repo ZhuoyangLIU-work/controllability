@@ -1,0 +1,17 @@
+defaults:
+  - model: qwen3_4b
+  - task: politeness_sft
+  - lora: attention_mlp
+  - router: frozen
+  - training: sft
+  - _self_
+
+seed: 42
+output_dir: >-
+  ${hydra:runtime.cwd}/outputs/${model.name}/${task.name}/lr${training.lr}_ep${training.epochs}_${lora.name}_${router.name}_aux${training.aux_loss_coef}_seed${seed}
+run_name: "${model.name}_${task.name}_lr${training.lr}_ep${training.epochs}_${lora.name}_${router.name}_seed${seed}"
+
+wandb:
+  project: "moe-vs-dense-posttrain"
+  group: "${model.name}_${task.name}"
+  tags: ["${model.arch}", "${task.name}", "${lora.name}", "${router.name}"]

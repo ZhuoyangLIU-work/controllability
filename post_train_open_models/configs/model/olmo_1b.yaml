@@ -1,0 +1,10 @@
+name: olmo_1b
+model_id: allenai/OLMo-1B-hf
+model_family: olmo
+arch: dense
+is_moe: false
+quantization: "none"
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05

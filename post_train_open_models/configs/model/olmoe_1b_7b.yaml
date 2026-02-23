@@ -1,0 +1,10 @@
+name: olmoe_1b_7b
+model_id: allenai/OLMoE-1B-7B-0924
+model_family: olmoe
+arch: moe
+is_moe: true
+quantization: "none"
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05

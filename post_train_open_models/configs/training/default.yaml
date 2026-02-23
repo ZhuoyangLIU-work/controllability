@@ -1,0 +1,9 @@
+batch_size: 4
+grad_accum: 4
+gradient_checkpointing: true
+optim: "paged_adamw_8bit"
+logging_steps: 10
+save_strategy: "epoch"
+eval_strategy: "epoch"
+load_best_model_at_end: true
+aux_loss_coef: 0.0

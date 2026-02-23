@@ -1,0 +1,6 @@
+defaults:
+  - default
+
+lr: 5e-6
+epochs: 1
+dpo_beta: 0.1

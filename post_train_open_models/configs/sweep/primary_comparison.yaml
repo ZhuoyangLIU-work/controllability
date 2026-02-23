@@ -1,0 +1,10 @@
+# Pre-registered Primary-1 comparison only
+# Core finding: Qwen3-4B (dense) vs Qwen3-30B-A3B (MoE) on both tasks
+# Uses default config values: LR=5e-5, epochs=3, lora=attention_mlp, router=frozen
+hydra:
+  mode: MULTIRUN
+  sweeper:
+    params:
+      model: qwen3_4b, qwen3_30b_a3b
+      task: politeness_sft, recommendation_sft
+      seed: 42, 123, 456

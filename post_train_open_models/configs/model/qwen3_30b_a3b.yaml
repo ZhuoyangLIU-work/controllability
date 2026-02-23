@@ -1,0 +1,10 @@
+name: qwen3_30b_a3b
+model_id: Qwen/Qwen3-30B-A3B-Base
+model_family: qwen3
+arch: moe
+is_moe: true
+quantization: "4bit"
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05

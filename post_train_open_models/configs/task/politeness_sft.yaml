@@ -1,0 +1,8 @@
+name: politeness
+type: sft
+max_seq_len: 512
+primary_metric: "eval/politeness_score"
+data:
+  enron_min_score: 0.7
+  enron_max_samples: 10000
+  val_split: 0.1

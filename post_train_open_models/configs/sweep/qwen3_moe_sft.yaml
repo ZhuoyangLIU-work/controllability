@@ -1,0 +1,22 @@
+# Full MoE SFT grid: 2 LR x 3 epochs x 2 LoRA x 3 router x 2 aux_loss x 3 seeds = 216 runs
+# (72 unique configs x 3 seeds)
+defaults:
+  - override /model: qwen3_30b_a3b
+
+hydra:
+  mode: MULTIRUN
+  sweeper:
+    params:
+      training.lr: 1e-5, 5e-5
+      training.epochs: 1, 3, 5
+      lora: attention_only, attention_mlp
+      router: frozen, unfrozen, staged
+      training.aux_loss_coef: 0.0, 0.01
+      seed: 42, 123, 456
+  launcher:
+    _target_: hydra_plugins.hydra_submitit_launcher.config.SlurmQueueConf
+    partition: gpu
+    gpus_per_node: 1
+    mem_gb: 48
+    timeout_min: 60
+    constraint: a40
