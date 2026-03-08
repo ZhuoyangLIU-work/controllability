@@ -1,0 +1,10 @@
+name: marin_dense_300m
+model_id: /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/model_copies/control_from_checkpoint_copy/dense/dense_300m__src-3007ef__step-7629
+model_family: marin_dense
+arch: dense
+is_moe: false
+quantization: "none"
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05

@@ -1,7 +1,7 @@
 name: recommendation
 type: sft
 max_seq_len: 1024
-primary_metric: "eval/rec_accuracy"
+primary_metric: "eval_loss"
 data:
   dataset: "amazon_reviews_movies_tv"
   train_samples: 10000

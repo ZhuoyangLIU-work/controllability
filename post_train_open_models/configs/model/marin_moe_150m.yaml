@@ -1,0 +1,10 @@
+name: marin_moe_150m
+model_id: /zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/model_copies/control_from_checkpoint_copy/moe/moe_150m__src-acb2b4__step-7000
+model_family: marin_moe
+arch: moe
+is_moe: true
+quantization: "none"
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05

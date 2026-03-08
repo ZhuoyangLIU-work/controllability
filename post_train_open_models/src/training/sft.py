@@ -11,6 +11,7 @@ from trl import SFTConfig, SFTTrainer
 from src.data.politeness import load_politeness_sft_data
 from src.data.recommendation import load_recommendation_sft_data
 from src.models.loader import load_model_and_tokenizer
+from src.models.router_config import get_num_experts
 from src.training.callbacks import (
     MoESFTTrainer,
     RoutingDiagnosticsCallback,
@@ -34,12 +35,12 @@ def train_sft(cfg: DictConfig):
         project=cfg.wandb.project,
         name=cfg.run_name,
         group=cfg.wandb.group,
-        tags=cfg.wandb.tags,
+        tags=list(cfg.wandb.tags) + ["sft"],
         config=dict(cfg),
     )
 
     # Load model + tokenizer
-    model, tokenizer = load_model_and_tokenizer(cfg.model)
+    model, tokenizer = load_model_and_tokenizer(cfg)
 
     # Load task data
     if cfg.task.name == "politeness":
@@ -58,7 +59,7 @@ def train_sft(cfg: DictConfig):
     routing_callback = None
     if cfg.model.is_moe:
         routing_callback = RoutingDiagnosticsCallback(
-            num_experts=model.config.num_local_experts,
+            num_experts=get_num_experts(model),
             top_k=model.config.num_experts_per_tok,
         )
         callbacks.append(routing_callback)
@@ -77,7 +78,7 @@ def train_sft(cfg: DictConfig):
         learning_rate=cfg.training.lr,
         per_device_train_batch_size=cfg.training.batch_size,
         gradient_accumulation_steps=cfg.training.grad_accum,
-        max_seq_length=cfg.task.max_seq_len,
+        max_length=cfg.task.max_seq_len,
         bf16=True,
         gradient_checkpointing=True,
         optim=cfg.training.optim,
@@ -118,6 +119,11 @@ def train_sft(cfg: DictConfig):
     # Save adapter only
     trainer.save_model(cfg.output_dir)
     logger.info(f"Saved adapter to {cfg.output_dir}")
+
+    # Save W&B run ID so eval can resume this run to sync metrics
+    import os
+    with open(os.path.join(cfg.output_dir, "wandb_run_id.txt"), "w") as f:
+        f.write(wandb.run.id)
 
     wandb.finish()
 

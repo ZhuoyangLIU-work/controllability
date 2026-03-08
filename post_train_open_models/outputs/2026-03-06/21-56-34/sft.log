@@ -1,0 +1,4 @@
+[2026-03-06 21:56:39,780][accelerate.utils.modeling][INFO] - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+[2026-03-06 21:56:45,982][src.models.loader][INFO] - Loaded Qwen/Qwen3-4B-Base | quantization=4bit | is_moe=False | trainable params: None
+[2026-03-06 21:56:47,301][src.data.politeness][INFO] - Intel Polite Guard (['polite', 'somewhat polite']): 40000 examples
+[2026-03-06 21:56:47,324][src.data.politeness][INFO] - Politeness SFT data: 18000 train, 2000 val

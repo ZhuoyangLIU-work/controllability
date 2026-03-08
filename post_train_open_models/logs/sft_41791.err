@@ -1,0 +1,25 @@
+2026-03-06 21:52:36.267071: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-03-06 21:52:36.330058: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-03-06 21:52:39.965506: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from WANDB_API_KEY.
+wandb: Currently logged in as: zyliu26 (zyliu26-stanford-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run ac1vtt3m
+wandb: Tracking run with wandb version 0.25.0
+wandb: Run data is saved locally in /yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/wandb/run-20260306_215245-ac1vtt3m
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run qwen3_4b_politeness_lr5e-05_ep3_attention_mlp_frozen_seed42
+wandb: ⭐️ View project at https://wandb.ai/zyliu26-stanford-university/moe-vs-dense-posttrain
+wandb: 🚀 View run at https://wandb.ai/zyliu26-stanford-university/moe-vs-dense-posttrain/runs/ac1vtt3m
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.45s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.17s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.49s/it]
+Filter:   0%|          | 0/80000 [00:00<?, ? examples/s]Filter:  14%|█▍        | 11000/80000 [00:00<00:00, 102544.75 examples/s]Filter:  45%|████▌     | 36000/80000 [00:00<00:00, 180524.40 examples/s]Filter:  79%|███████▉  | 63000/80000 [00:00<00:00, 216600.87 examples/s]Filter: 100%|██████████| 80000/80000 [00:00<00:00, 205458.61 examples/s]
+Map:   0%|          | 0/40000 [00:00<?, ? examples/s]Map:   4%|▎         | 1485/40000 [00:00<00:02, 14768.68 examples/s]Map:   9%|▉         | 3603/40000 [00:00<00:05, 6119.22 examples/s] Map:  13%|█▎        | 5099/40000 [00:00<00:04, 8035.03 examples/s]Map:  17%|█▋        | 6707/40000 [00:00<00:03, 9936.56 examples/s]Map:  21%|██        | 8204/40000 [00:00<00:02, 11206.32 examples/s]Map:  25%|██▍       | 9862/40000 [00:00<00:02, 12537.23 examples/s]Map:  28%|██▊       | 11355/40000 [00:01<00:02, 13189.22 examples/s]Map:  32%|███▏      | 12970/40000 [00:01<00:01, 14015.95 examples/s]Map:  38%|███▊      | 15226/40000 [00:01<00:01, 14396.84 examples/s]Map:  42%|████▏     | 16797/40000 [00:01<00:01, 14690.45 examples/s]Map:  48%|████▊     | 19058/40000 [00:01<00:01, 14825.44 examples/s]Map:  52%|█████▏    | 20661/40000 [00:01<00:01, 15130.51 examples/s]Map:  57%|█████▊    | 23000/40000 [00:01<00:01, 15102.42 examples/s]Map:  61%|██████▏   | 24597/40000 [00:01<00:01, 15318.15 examples/s]Map:  67%|██████▋   | 26946/40000 [00:02<00:00, 15433.76 examples/s]Map:  73%|███████▎  | 29175/40000 [00:02<00:00, 15239.10 examples/s]Map:  77%|███████▋  | 30865/40000 [00:02<00:00, 15463.99 examples/s]Map:  83%|████████▎ | 33111/40000 [00:02<00:00, 15293.32 examples/s]Map:  87%|████████▋ | 34709/40000 [00:02<00:00, 15458.15 examples/s]Map:  92%|█████████▎| 37000/40000 [00:02<00:00, 15319.38 examples/s]Map:  97%|█████████▋| 38609/40000 [00:02<00:00, 15505.60 examples/s]Map: 100%|██████████| 40000/40000 [00:03<00:00, 13196.02 examples/s]
+Error executing job with overrides: ['model=qwen3_4b', 'task=politeness_sft', 'lora=attention_mlp', 'router=frozen']
+Traceback (most recent call last):
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/src/training/sft.py", line 75, in train_sft
+    training_args = SFTConfig(
+                    ^^^^^^^^^^
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'max_seq_length'
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

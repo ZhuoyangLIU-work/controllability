@@ -43,8 +43,9 @@ class PolitenessEvaluator:
             with torch.no_grad():
                 logits = self._scorer(**inputs).logits
                 probs = torch.softmax(logits, dim=-1)
-                # Assume class 1 = "Polite"
-                polite_probs = probs[:, 1].cpu().tolist()
+                # id2label: {0: 'polite', 1: 'somewhat polite', 2: 'neutral', 3: 'impolite'}
+                # Combine polite + somewhat polite as the politeness score
+                polite_probs = (probs[:, 0] + probs[:, 1]).cpu().tolist()
                 scores.extend(polite_probs)
 
         return scores
@@ -80,12 +81,6 @@ def compute_convokit_strategies(texts: list[str]) -> dict[str, float]:
     Compute ConvoKit politeness strategy features across texts.
     Returns mean counts of each strategy.
     """
-    try:
-        from convokit import TextParser
-    except ImportError:
-        logger.warning("convokit not installed, skipping strategy analysis")
-        return {}
-
     # Politeness strategy keywords (simplified)
     strategies = {
         "gratitude": ["thank", "thanks", "grateful", "appreciate"],

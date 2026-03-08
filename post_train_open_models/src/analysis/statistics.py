@@ -33,7 +33,7 @@ def cohens_d(group_a: list[float], group_b: list[float]) -> float:
     """Compute Cohen's d effect size for two groups."""
     a = np.array(group_a)
     b = np.array(group_b)
-    pooled_std = np.sqrt((a.std() ** 2 + b.std() ** 2) / 2)
+    pooled_std = np.sqrt((a.std(ddof=1) ** 2 + b.std(ddof=1) ** 2) / 2)
     if pooled_std < 1e-10:
         return 0.0
     return (a.mean() - b.mean()) / pooled_std

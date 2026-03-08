@@ -31,8 +31,8 @@ def evaluate_binary_accuracy(
 
         with torch.no_grad():
             out = model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
-        response = tokenizer.decode(out[0], skip_special_tokens=True)
-        generated = response[len(prompt):].strip().lower()
+        generated_ids = out[0, inputs.input_ids.shape[1]:]
+        generated = tokenizer.decode(generated_ids, skip_special_tokens=True).strip().lower()
 
         expected = "yes" if row["label"] == 1 else "no"
         if generated.startswith(expected):
@@ -72,8 +72,8 @@ def evaluate_ranking(
 
         with torch.no_grad():
             out = model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
-        response = tokenizer.decode(out[0], skip_special_tokens=True)
-        generated = response[len(prompt):].strip().lower()
+        generated_ids = out[0, inputs.input_ids.shape[1]:]
+        generated = tokenizer.decode(generated_ids, skip_special_tokens=True).strip().lower()
 
         # Score: 1.0 if model says "yes", 0.0 otherwise
         score = 1.0 if generated.startswith("yes") else 0.0
@@ -85,8 +85,8 @@ def evaluate_ranking(
     n_users = 0
 
     for uid, scored_items in user_scores.items():
-        # Sort by model score (descending), then by label (positive first for ties)
-        ranked = sorted(scored_items, key=lambda x: (-x[0], -x[1]))
+        # Sort by model score (descending); no tie-breaking on labels
+        ranked = sorted(scored_items, key=lambda x: -x[0])
         labels = [item[1] for item in ranked]
 
         for k in k_values:

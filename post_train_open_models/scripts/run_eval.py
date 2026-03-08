@@ -6,6 +6,7 @@ import logging
 import os
 
 import torch
+import wandb
 from peft import PeftModel
 
 from src.evaluation.alignment_tax import run_alignment_tax_eval
@@ -23,6 +24,7 @@ def run_task_eval(
     quantization: str,
     eval_type: str,
     output_dir: str,
+    wandb_run_id: str | None = None,
 ):
     """Run evaluation on a checkpoint."""
     os.makedirs(output_dir, exist_ok=True)
@@ -32,6 +34,7 @@ def run_task_eval(
             adapter_path=adapter_path,
             base_model_id=model_id,
             output_dir=output_dir,
+            quantization=quantization,
         )
     else:
         # Load model for task-specific eval
@@ -73,6 +76,14 @@ def run_task_eval(
         json.dump(results, f, indent=2, default=str)
     logger.info(f"Evaluation results saved to {output_path}")
 
+    # Sync results to W&B training run if run ID provided
+    if wandb_run_id:
+        with wandb.init(
+            id=wandb_run_id, resume="must", project="moe-vs-dense-posttrain"
+        ):
+            wandb.summary.update(results)
+        logger.info(f"Synced eval results to W&B run {wandb_run_id}")
+
     return results
 
 
@@ -84,6 +95,8 @@ if __name__ == "__main__":
     parser.add_argument("--eval_type", choices=["politeness", "recommendation", "alignment_tax"],
                         required=True)
     parser.add_argument("--output_dir", default="outputs/eval/")
+    parser.add_argument("--wandb_run_id", default=None,
+                        help="W&B run ID to sync eval results to (resumes the training run)")
     args = parser.parse_args()
 
     run_task_eval(
@@ -92,4 +105,5 @@ if __name__ == "__main__":
         quantization=args.quantization,
         eval_type=args.eval_type,
         output_dir=args.output_dir,
+        wandb_run_id=args.wandb_run_id,
     )

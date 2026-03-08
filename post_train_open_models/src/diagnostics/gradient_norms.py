@@ -2,12 +2,12 @@
 
 Separates gradient L2 norms into:
 - Router parameters (mlp.gate.weight)
-- Expert FFN parameters (up_proj, down_proj, gate_proj)
+- Expert FFN parameters (up_proj, down_proj, gate_proj, w1, w2, w3)
 - Attention parameters (q_proj, k_proj, v_proj, o_proj)
 - Other parameters (embeddings, layernorm, etc.)
 """
 
-from src.models.router_config import ROUTER_PARAM_SUFFIX
+from src.models.router_config import is_router_param
 
 
 def compute_decomposed_gradient_norms(model) -> dict[str, float]:
@@ -22,11 +22,10 @@ def compute_decomposed_gradient_norms(model) -> dict[str, float]:
             continue
         norm_sq = param.grad.norm().item() ** 2
 
-        if name.endswith(ROUTER_PARAM_SUFFIX):
+        if is_router_param(name):
             router_sq += norm_sq
-        elif any(k in name for k in ["up_proj", "down_proj"]):
-            expert_sq += norm_sq
-        elif "gate_proj" in name:
+        elif any(k in name for k in ["up_proj", "down_proj", "gate_proj",
+                                      ".w1.", ".w2.", ".w3."]):
             expert_sq += norm_sq
         elif any(k in name for k in ["q_proj", "k_proj", "v_proj", "o_proj"]):
             attn_sq += norm_sq

@@ -1,0 +1,4 @@
+- model=qwen3_4b
+- task=politeness_sft
+- lora=attention_mlp
+- router=frozen

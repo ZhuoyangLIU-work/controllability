@@ -22,17 +22,10 @@ import wandb
 from transformers import TrainerCallback
 from trl import SFTTrainer
 
-from src.models.router_config import ROUTER_PARAM_SUFFIX, find_router_params
+from src.diagnostics.expert_utilization import compute_gini
+from src.models.router_config import find_router_params, is_router_param
 
 logger = logging.getLogger(__name__)
-
-
-def compute_gini(counts: torch.Tensor) -> float:
-    """Compute Gini coefficient from a distribution of counts/frequencies."""
-    sorted_counts = torch.sort(counts)[0]
-    n = len(sorted_counts)
-    index = torch.arange(1, n + 1, dtype=torch.float, device=counts.device)
-    return (2 * (index * sorted_counts).sum() / (n * sorted_counts.sum()) - (n + 1) / n).item()
 
 
 class RoutingDiagnosticsCallback(TrainerCallback):
@@ -109,12 +102,12 @@ class RoutingDiagnosticsCallback(TrainerCallback):
                 continue
             norm_sq = param.grad.norm().item() ** 2
 
-            if name.endswith(ROUTER_PARAM_SUFFIX):
+            if is_router_param(name):
                 router_sq += norm_sq
-            elif any(k in name for k in ["up_proj", "down_proj"]):
-                expert_sq += norm_sq
-            elif "gate_proj" in name:
-                # Expert SwiGLU gating — NOT router (router is mlp.gate.weight)
+            elif any(k in name for k in ["up_proj", "down_proj", "gate_proj",
+                                          ".w1.", ".w2.", ".w3."]):
+                # Expert FFN: up_proj/down_proj/gate_proj (Qwen3/OLMoE)
+                # or w1/w2/w3 (Mixtral/Marin)
                 expert_sq += norm_sq
             elif any(k in name for k in ["q_proj", "k_proj", "v_proj", "o_proj"]):
                 attn_sq += norm_sq

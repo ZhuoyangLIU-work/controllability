@@ -25,7 +25,7 @@ from src.models.lora_targets import resolve_lora_targets
 logger = logging.getLogger(__name__)
 
 
-@hydra.main(config_path="../../configs", config_name="config", version_base="1.3")
+@hydra.main(config_path="../../configs", config_name="config_dpo", version_base="1.3")
 def train_dpo(cfg: DictConfig):
     wandb.init(
         project=cfg.wandb.project,
@@ -34,6 +34,13 @@ def train_dpo(cfg: DictConfig):
         tags=cfg.wandb.tags + ["dpo"],
         config=dict(cfg),
     )
+
+    # Validate required config
+    if not hasattr(cfg, "sft_adapter_path") or cfg.sft_adapter_path is None:
+        raise ValueError(
+            "cfg.sft_adapter_path is required for DPO training. "
+            "Set it via CLI: sft_adapter_path=/path/to/sft/adapter"
+        )
 
     # Load base model (no LoRA yet)
     model, tokenizer = load_model_and_tokenizer_base(cfg.model)
@@ -51,7 +58,7 @@ def train_dpo(cfg: DictConfig):
             r=cfg.model.lora.r,
             lora_alpha=cfg.model.lora.alpha,
             lora_dropout=cfg.model.lora.dropout,
-            target_modules=resolve_lora_targets(cfg.model),
+            target_modules=resolve_lora_targets(cfg.lora.target, cfg.model.model_family),
             bias="none",
             task_type="CAUSAL_LM",
         )
@@ -72,7 +79,7 @@ def train_dpo(cfg: DictConfig):
             r=cfg.model.lora.r,
             lora_alpha=cfg.model.lora.alpha,
             lora_dropout=cfg.model.lora.dropout,
-            target_modules=resolve_lora_targets(cfg.model),
+            target_modules=resolve_lora_targets(cfg.lora.target, cfg.model.model_family),
             bias="none",
             task_type="CAUSAL_LM",
         )

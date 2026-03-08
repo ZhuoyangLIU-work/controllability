@@ -105,6 +105,7 @@ def _generate_instruction_examples(
                 answer="Yes",
             ),
             "user_id": uid,
+            "candidate": positive["title"],
             "label": 1,
         }
 
@@ -121,6 +122,7 @@ def _generate_instruction_examples(
                 answer="No",
             ),
             "user_id": uid,
+            "candidate": neg_title,
             "label": 0,
         }
 
@@ -168,11 +170,11 @@ def prepare_ranking_candidates(
         history = user_items[uid][:-1]
         history_str = ", ".join([f'"{it["title"]}"' for it in history[-5:]])
 
-        # Positive candidate
+        # Positive candidate — use the stored candidate field directly
         candidates.append({
             "user_id": uid,
             "history": history_str,
-            "candidate": row["text"].split('"')[1] if '"' in row["text"] else "",
+            "candidate": row["candidate"],
             "label": 1,
         })
         # Negative candidates

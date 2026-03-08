@@ -1,7 +1,7 @@
 name: politeness
 type: dpo
 max_seq_len: 512
-primary_metric: "eval/politeness_score"
+primary_metric: "eval_loss"
 data:
   enron_high_min_score: 0.7
   enron_low_max_score: 0.3

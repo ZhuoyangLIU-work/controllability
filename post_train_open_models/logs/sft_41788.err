@@ -1,0 +1,12 @@
+2026-03-06 21:43:10.184438: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-03-06 21:43:10.246901: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-03-06 21:43:14.143334: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Traceback (most recent call last):
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/scripts/train_sft.py", line 3, in <module>
+    from src.training.sft import train_sft
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/src/training/sft.py", line 15, in <module>
+    from src.training.callbacks import (
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/src/training/callbacks.py", line 25, in <module>
+    from src.models.router_config import ROUTER_PARAM_SUFFIX, find_router_params
+ImportError: cannot import name 'ROUTER_PARAM_SUFFIX' from 'src.models.router_config' (/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/src/models/router_config.py)

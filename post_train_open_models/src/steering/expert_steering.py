@@ -146,7 +146,7 @@ class ExpertSteeringEngine:
         """Create a forward hook that modifies gate logits."""
         def hook_fn(module, input, output):
             # output is the gate logits: (batch * seq_len, num_experts)
-            logits = output
+            logits = output.clone()
             for expert_idx in profile.polite_experts:
                 logits[:, expert_idx] += boost
             for expert_idx in profile.impolite_experts:
@@ -164,10 +164,16 @@ class ExpertSteeringEngine:
         raise ValueError(f"Cannot find decoder layers in {type(self.model)}")
 
     def _get_gate_module(self, layer):
-        """Get the MoE gate/router module from a decoder layer."""
+        """Get the MoE gate/router module from a decoder layer.
+
+        Supports both Qwen3-MoE/OLMoE (layer.mlp.gate) and
+        Mixtral/Marin (layer.block_sparse_moe.gate).
+        """
         if hasattr(layer, "mlp") and hasattr(layer.mlp, "gate"):
             return layer.mlp.gate
+        if hasattr(layer, "block_sparse_moe") and hasattr(layer.block_sparse_moe, "gate"):
+            return layer.block_sparse_moe.gate
         raise ValueError(
             f"Cannot find gate module in layer {type(layer)}. "
-            f"Expected layer.mlp.gate"
+            f"Expected layer.mlp.gate or layer.block_sparse_moe.gate"
         )

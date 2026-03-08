@@ -14,6 +14,7 @@ import wandb
 from src.analysis.cross_task import cross_task_analysis
 from src.analysis.pareto import plot_pareto
 from src.analysis.statistics import run_primary_comparisons
+from src.evaluation.alignment_tax import compute_alignment_tax
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(name)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
@@ -51,22 +52,36 @@ def run_analysis(project: str, output_dir: str):
     all_results = collect_results_from_wandb(project)
     logger.info(f"Collected {len(all_results)} runs")
 
-    # 1. Primary comparisons (MoE vs Dense)
+    # 1. Primary comparisons (config-matched MoE vs Dense)
     logger.info("Running primary comparisons...")
-    comparison_data = {"moe_politeness": [], "dense_politeness": [],
-                       "moe_recommendation": [], "dense_recommendation": []}
+    # Config-matched pairs: (dense_model, moe_model)
+    MATCHED_PAIRS = [
+        ("qwen3_4b", "qwen3_30b_a3b"),
+        ("olmo_1b", "olmoe_1b_7b"),
+        ("marin_dense_300m", "marin_moe_300m"),
+        ("marin_dense_150m", "marin_moe_150m"),
+    ]
 
-    for key, result in all_results.items():
-        task = result["task"]
-        is_moe = result["is_moe"]
-        score = result["summary"].get("eval/politeness_score",
-                result["summary"].get("eval/rec_accuracy"))
-        if score is None:
-            continue
-
-        group = f"{'moe' if is_moe else 'dense'}_{task}"
-        if group in comparison_data:
-            comparison_data[group].append(score)
+    comparison_data = {}
+    for task in ["politeness", "recommendation"]:
+        score_key = "eval/politeness_score" if task == "politeness" else "eval/rec_accuracy"
+        for dense_name, moe_name in MATCHED_PAIRS:
+            pair_key = f"{dense_name}_vs_{moe_name}_{task}"
+            dense_scores = []
+            moe_scores = []
+            for key, result in all_results.items():
+                if result["task"] != task:
+                    continue
+                score = result["summary"].get(score_key)
+                if score is None:
+                    continue
+                if result["model"] == dense_name:
+                    dense_scores.append(score)
+                elif result["model"] == moe_name:
+                    moe_scores.append(score)
+            if dense_scores and moe_scores:
+                comparison_data[f"dense_{pair_key}"] = dense_scores
+                comparison_data[f"moe_{pair_key}"] = moe_scores
 
     primary_results = run_primary_comparisons(comparison_data)
     with open(os.path.join(output_dir, "primary_comparisons.json"), "w") as f:
@@ -74,6 +89,22 @@ def run_analysis(project: str, output_dir: str):
 
     # 2. Pareto analysis
     logger.info("Computing Pareto frontiers...")
+
+    # Load base model benchmark results (pre-computed)
+    base_benchmarks_path = os.path.join(
+        os.path.dirname(os.path.dirname(__file__)), "configs", "base_benchmarks.json"
+    )
+    base_benchmarks = {}
+    if os.path.exists(base_benchmarks_path):
+        with open(base_benchmarks_path) as f:
+            base_benchmarks = json.load(f)
+    else:
+        logger.warning(
+            f"Base benchmarks not found at {base_benchmarks_path}. "
+            "Pareto analysis requires base model eval results. "
+            "Run alignment_tax eval on base models first."
+        )
+
     for task in ["politeness", "recommendation"]:
         task_scores = []
         alignment_taxes = []
@@ -85,13 +116,26 @@ def run_analysis(project: str, output_dir: str):
                 continue
             score_key = "eval/politeness_score" if task == "politeness" else "eval/rec_accuracy"
             score = result["summary"].get(score_key)
-            mmlu = result["summary"].get("eval/mmlu")
-            if score is not None and mmlu is not None:
-                # Alignment tax = base MMLU - fine-tuned MMLU (higher = more tax)
-                task_scores.append(score)
-                alignment_taxes.append(max(0, 0.5 - mmlu))  # placeholder base=0.5
-                labels.append(result["model"])
-                is_moe_list.append(result["is_moe"])
+            model_name = result["model"]
+            finetuned_mmlu = result["summary"].get("eval/mmlu")
+
+            if score is None or finetuned_mmlu is None:
+                continue
+
+            base_mmlu = base_benchmarks.get(model_name, {}).get("eval/mmlu")
+            if base_mmlu is None:
+                continue
+
+            # Alignment tax = base MMLU - fine-tuned MMLU (higher = more tax)
+            base_results = {"eval/mmlu": base_mmlu}
+            finetuned_results = {"eval/mmlu": finetuned_mmlu}
+            tax = compute_alignment_tax(base_results, finetuned_results)
+            tax_value = tax.get("alignment_tax/mmlu", 0.0)
+
+            task_scores.append(score)
+            alignment_taxes.append(tax_value)
+            labels.append(model_name)
+            is_moe_list.append(result["is_moe"])
 
         if task_scores:
             plot_pareto(

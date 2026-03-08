@@ -83,8 +83,8 @@ def load_politeness_steering_pairs(n_augmented: int = 100, seed: int = 42) -> li
 def _augment_from_intel(n: int, seed: int) -> list[tuple[str, str]]:
     """Generate additional contrastive pairs from Intel Polite Guard data."""
     ds = load_dataset("Intel/polite-guard", split="train")
-    polite = [row["text"] for row in ds if row["label"] == "Polite"]
-    impolite = [row["text"] for row in ds if row["label"] == "Impolite"]
+    polite = [row["text"] for row in ds if row["label"] == "polite"]
+    impolite = [row["text"] for row in ds if row["label"] == "impolite"]
 
     import random
     rng = random.Random(seed)

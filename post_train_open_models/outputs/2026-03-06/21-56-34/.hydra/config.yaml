@@ -1,0 +1,48 @@
+model:
+  name: qwen3_4b
+  model_id: Qwen/Qwen3-4B-Base
+  model_family: qwen3
+  arch: dense
+  is_moe: false
+  quantization: 4bit
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.05
+task:
+  name: politeness
+  type: sft
+  max_seq_len: 512
+  primary_metric: eval/politeness_score
+  data:
+    max_samples: 20000
+    val_split: 0.1
+lora:
+  name: attention_mlp
+  target: attention_mlp
+router:
+  name: frozen
+  strategy: frozen
+training:
+  batch_size: 4
+  grad_accum: 4
+  gradient_checkpointing: true
+  optim: paged_adamw_8bit
+  logging_steps: 10
+  save_strategy: epoch
+  eval_strategy: epoch
+  load_best_model_at_end: true
+  aux_loss_coef: 0.0
+  lr: 5.0e-05
+  epochs: 3
+seed: 42
+output_dir: ${hydra:runtime.cwd}/outputs/${model.name}/${task.name}/lr${training.lr}_ep${training.epochs}_${lora.name}_${router.name}_aux${training.aux_loss_coef}_seed${seed}
+run_name: ${model.name}_${task.name}_lr${training.lr}_ep${training.epochs}_${lora.name}_${router.name}_seed${seed}
+wandb:
+  project: moe-vs-dense-posttrain
+  group: ${model.name}_${task.name}
+  tags:
+  - ${model.arch}
+  - ${task.name}
+  - ${lora.name}
+  - ${router.name}

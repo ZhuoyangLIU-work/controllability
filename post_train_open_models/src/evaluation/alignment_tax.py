@@ -21,16 +21,18 @@ BENCHMARK_TASKS = {
 
 
 def run_alignment_tax_eval(
-    adapter_path: str,
+    adapter_path: str | None,
     base_model_id: str,
     output_dir: str,
     tasks: list[str] | None = None,
     batch_size: int = 4,
+    quantization: str = "none",
 ) -> dict:
     """
-    Run lm-evaluation-harness on the fine-tuned model.
+    Run lm-evaluation-harness on the fine-tuned model (or base model if no adapter).
 
     Uses the lm_eval CLI with PEFT adapter loading.
+    Supports 4-bit quantization for QLoRA models via load_in_4bit.
     """
     tasks = tasks or list(BENCHMARK_TASKS.keys())
     results = {}
@@ -39,10 +41,20 @@ def run_alignment_tax_eval(
         task_cfg = BENCHMARK_TASKS[task_name]
         output_path = Path(output_dir) / f"eval_{task_name}.json"
 
+        # Build model_args string
+        model_args_parts = [f"pretrained={base_model_id}"]
+        if adapter_path:
+            model_args_parts.append(f"peft={adapter_path}")
+        if quantization == "4bit":
+            model_args_parts.append("load_in_4bit=True")
+        else:
+            model_args_parts.append("dtype=bfloat16")
+        model_args = ",".join(model_args_parts)
+
         cmd = [
             "lm_eval",
             "--model", "hf",
-            "--model_args", f"pretrained={base_model_id},peft={adapter_path},dtype=bfloat16",
+            "--model_args", model_args,
             "--tasks", task_cfg["task"],
             "--num_fewshot", str(task_cfg["num_fewshot"]),
             "--batch_size", str(batch_size),

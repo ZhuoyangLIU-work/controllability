@@ -4,7 +4,6 @@ Computes loss along two random directions in parameter space to
 visualize the local loss landscape around a trained checkpoint.
 """
 
-import copy
 import logging
 
 import torch

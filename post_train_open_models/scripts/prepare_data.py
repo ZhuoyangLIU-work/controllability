@@ -1,11 +1,10 @@
 """Phase 0: Download, preprocess, and validate all datasets.
 
 Prepares:
-1. Politeness SFT data (Enron + Intel Polite Guard)
-2. Recommendation SFT data (Amazon Reviews Movies & TV)
+1. Politeness SFT data (Intel Polite Guard)
+2. Recommendation SFT data + test split (Amazon Reviews Movies & TV)
 3. DPO preference pairs (embedding-matched, seeded)
 4. CAA steering pairs (politeness + sentiment)
-5. Ranking evaluation candidates
 """
 
 import json
@@ -26,21 +25,27 @@ def prepare_all(seed: int = 42):
     # 1. Politeness SFT data
     logger.info("=" * 60)
     logger.info("Preparing politeness SFT data...")
-    from src.data.politeness import load_enron_high_politeness, load_intel_polite_guard
+    from src.data.politeness import load_intel_polite_guard
 
-    enron = load_enron_high_politeness(min_score=0.7, max_samples=10_000, seed=seed)
-    intel_polite = load_intel_polite_guard(label="Polite")
-    stats["enron_high_politeness"] = len(enron)
+    intel_polite = load_intel_polite_guard(labels=["polite", "somewhat polite"])
     stats["intel_polite_guard"] = len(intel_polite)
-
-    # Save preprocessed
-    enron.save_to_disk(os.path.join(DATA_DIR, "enron_high_politeness"))
     intel_polite.save_to_disk(os.path.join(DATA_DIR, "intel_polite_guard"))
 
-    # 2. DPO pairs
+    # 2. Recommendation SFT data + test split
+    logger.info("=" * 60)
+    logger.info("Preparing recommendation data...")
+    from omegaconf import OmegaConf
+    rec_cfg = OmegaConf.create({
+        "data": {"train_samples": 10_000, "test_samples": 1_000},
+    })
+    from src.data.recommendation import load_recommendation_sft_data
+    _, rec_test_ds = load_recommendation_sft_data(rec_cfg, seed=seed)
+    stats["recommendation_test"] = len(rec_test_ds)
+    rec_test_ds.save_to_disk(os.path.join(DATA_DIR, "recommendation_test"))
+
+    # 3. DPO pairs
     logger.info("=" * 60)
     logger.info("Constructing DPO preference pairs...")
-    from omegaconf import OmegaConf
     dpo_cfg = OmegaConf.create({
         "data": {
             "enron_high_min_score": 0.7,
@@ -55,7 +60,7 @@ def prepare_all(seed: int = 42):
     stats["dpo_pairs"] = len(dpo_pairs)
     dpo_pairs.save_to_disk(os.path.join(DATA_DIR, "dpo_politeness_pairs"))
 
-    # 3. Steering pairs
+    # 4. Steering pairs
     logger.info("=" * 60)
     logger.info("Loading steering pairs...")
     from src.data.steering_pairs import load_politeness_steering_pairs, validate_steering_pairs
@@ -74,7 +79,7 @@ def prepare_all(seed: int = 42):
     with open(os.path.join(DATA_DIR, "sentiment_steering_pairs.json"), "w") as f:
         json.dump(sentiment_pairs, f, indent=2)
 
-    # 4. Summary
+    # 5. Summary
     logger.info("=" * 60)
     logger.info("Data preparation summary:")
     for key, value in stats.items():

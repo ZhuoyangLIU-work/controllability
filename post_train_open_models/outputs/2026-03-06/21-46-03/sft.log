@@ -1,0 +1,2 @@
+[2026-03-06 21:46:09,560][accelerate.utils.modeling][INFO] - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+[2026-03-06 21:46:17,160][src.models.loader][INFO] - Loaded Qwen/Qwen3-4B-Base | quantization=4bit | is_moe=False | trainable params: None

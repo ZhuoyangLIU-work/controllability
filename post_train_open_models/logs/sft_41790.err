@@ -1,0 +1,39 @@
+2026-03-06 21:45:54.115704: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-03-06 21:45:54.179019: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-03-06 21:45:58.089372: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from WANDB_API_KEY.
+wandb: Currently logged in as: zyliu26 (zyliu26-stanford-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run u3mj46bd
+wandb: Tracking run with wandb version 0.25.0
+wandb: Run data is saved locally in /yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/wandb/run-20260306_214604-u3mj46bd
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run qwen3_4b_politeness_lr5e-05_ep3_attention_mlp_frozen_seed42
+wandb: ⭐️ View project at https://wandb.ai/zyliu26-stanford-university/moe-vs-dense-posttrain
+wandb: 🚀 View run at https://wandb.ai/zyliu26-stanford-university/moe-vs-dense-posttrain/runs/u3mj46bd
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.55s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.76s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.85s/it]
+Error executing job with overrides: ['model=qwen3_4b', 'task=politeness_sft', 'lora=attention_mlp', 'router=frozen']
+Traceback (most recent call last):
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/src/training/sft.py", line 47, in train_sft
+    train_ds, val_ds = load_politeness_sft_data(cfg.task, seed=cfg.seed)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/src/data/politeness.py", line 23, in load_politeness_sft_data
+    enron_ds = load_enron_high_politeness(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/src/data/politeness.py", line 51, in load_enron_high_politeness
+    ds = load_dataset("Genius1237/enron_email_politeness", split="train")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/.venv/lib/python3.11/site-packages/datasets/load.py", line 1485, in load_dataset
+    builder_instance = load_dataset_builder(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/.venv/lib/python3.11/site-packages/datasets/load.py", line 1130, in load_dataset_builder
+    dataset_module = dataset_module_factory(
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/.venv/lib/python3.11/site-packages/datasets/load.py", line 1023, in dataset_module_factory
+    raise e1 from None
+  File "/yen/projects/students/zyliu-forestpub/llm_sparsity_alignment/project/post_train_open_models/.venv/lib/python3.11/site-packages/datasets/load.py", line 980, in dataset_module_factory
+    raise DatasetNotFoundError(f"Dataset '{path}' doesn't exist on the Hub or cannot be accessed.") from e
+datasets.exceptions.DatasetNotFoundError: Dataset 'Genius1237/enron_email_politeness' doesn't exist on the Hub or cannot be accessed.
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

@@ -12,25 +12,31 @@ import torch
 from peft import LoraConfig, PeftModel, get_peft_model
 from transformers import AutoModelForCausalLM, BitsAndBytesConfig
 
-from src.models.lora_targets import ATTENTION_MODULES, FFN_MODULES
-from src.models.router_config import ROUTER_PARAM_SUFFIX, find_router_params
+from src.models.lora_targets import ATTENTION_MODULES, FFN_MODULES, MIXTRAL_FFN_MODULES
+from src.models.router_config import find_router_params
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(name)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
 
+MARIN_CKPT_BASE = "/zfs/projects/students/zyliu-forestpub/llm_sparsity_alignment/runs/model_copies/control_from_checkpoint_copy"
+
 MODELS = [
-    {"model_id": "Qwen/Qwen3-4B-Base", "quantization": "4bit", "is_moe": False},
-    {"model_id": "Qwen/Qwen3-30B-A3B-Base", "quantization": "4bit", "is_moe": True},
-    {"model_id": "Qwen/Qwen3-8B-Base", "quantization": "4bit", "is_moe": False},
-    {"model_id": "allenai/OLMoE-1B-7B-0924", "quantization": "none", "is_moe": True},
-    {"model_id": "allenai/OLMo-1B-hf", "quantization": "none", "is_moe": False},
+    {"model_id": "Qwen/Qwen3-4B-Base", "quantization": "4bit", "is_moe": False, "model_family": "qwen3"},
+    {"model_id": "Qwen/Qwen3-30B-A3B-Base", "quantization": "4bit", "is_moe": True, "model_family": "qwen3"},
+    {"model_id": "Qwen/Qwen3-8B-Base", "quantization": "4bit", "is_moe": False, "model_family": "qwen3"},
+    {"model_id": "allenai/OLMoE-1B-7B-0924", "quantization": "none", "is_moe": True, "model_family": "olmoe"},
+    {"model_id": "allenai/OLMo-1B-hf", "quantization": "none", "is_moe": False, "model_family": "olmo"},
+    {"model_id": f"{MARIN_CKPT_BASE}/dense/dense_300m__src-3007ef__step-7629", "quantization": "none", "is_moe": False, "model_family": "marin_dense"},
+    {"model_id": f"{MARIN_CKPT_BASE}/moe/moe_300m__src-f26139__step-1000", "quantization": "none", "is_moe": True, "model_family": "marin_moe"},
+    {"model_id": f"{MARIN_CKPT_BASE}/dense/dense_150m__src-4dbdfb__step-11444", "quantization": "none", "is_moe": False, "model_family": "marin_dense"},
+    {"model_id": f"{MARIN_CKPT_BASE}/moe/moe_150m__src-acb2b4__step-7000", "quantization": "none", "is_moe": True, "model_family": "marin_moe"},
 ]
 
 
-def validate_model(model_id: str, quantization: str, is_moe: bool) -> dict:
+def validate_model(model_id: str, quantization: str, is_moe: bool, model_family: str = "") -> dict:
     """Run all validation checks for a single model."""
     logger.info(f"{'='*60}")
-    logger.info(f"Validating: {model_id} (quant={quantization}, moe={is_moe})")
+    logger.info(f"Validating: {model_id} (quant={quantization}, moe={is_moe}, family={model_family})")
     logger.info(f"{'='*60}")
 
     results = {"model_id": model_id, "checks": {}}
@@ -83,12 +89,13 @@ def validate_model(model_id: str, quantization: str, is_moe: bool) -> dict:
         results["checks"]["router_logits_ok"] = True
 
         # Read num_experts from config
-        results["checks"]["num_local_experts"] = model.config.num_local_experts
+        results["checks"]["num_experts"] = getattr(model.config, "num_experts", getattr(model.config, "num_local_experts", None))
         results["checks"]["num_experts_per_tok"] = model.config.num_experts_per_tok
 
     # 5. Test LoRA targeting
+    ffn = MIXTRAL_FFN_MODULES if model_family in {"mixtral", "marin_moe"} else FFN_MODULES
     for target_name, modules in [("attention_only", ATTENTION_MODULES),
-                                  ("attention_mlp", ATTENTION_MODULES + FFN_MODULES)]:
+                                  ("attention_mlp", ATTENTION_MODULES + ffn)]:
         lora_config = LoraConfig(
             r=16, lora_alpha=32, lora_dropout=0.05,
             target_modules=modules, bias="none", task_type="CAUSAL_LM",

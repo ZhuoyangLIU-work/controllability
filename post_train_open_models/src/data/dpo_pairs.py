@@ -3,7 +3,7 @@
 Constructs chosen/rejected pairs via:
 1. Enron-derived: embed all sentences, pair high-score (>0.7) with
    low-score (<0.3) by cosine similarity > 0.6 threshold.
-2. Intel-derived: pair "Polite" with "Impolite" from same domain.
+2. Intel-derived: pair "polite" with "impolite" from same domain.
 3. Validate: score all pairs with Intel Polite Guard model,
    discard where chosen_score <= rejected_score.
 
@@ -18,6 +18,8 @@ from datasets import Dataset, load_dataset
 from sklearn.metrics.pairwise import cosine_similarity as cos_sim
 
 logger = logging.getLogger(__name__)
+
+DPO_PROMPT = "Respond politely to a message.\n\n"
 
 
 def load_politeness_dpo_data(cfg, seed: int = 42) -> tuple[Dataset, Dataset]:
@@ -73,6 +75,7 @@ def construct_politeness_dpo_pairs(cfg, seed: int = 42) -> Dataset:
             chosen_j = rng.choice(candidates)
             used_low.add(chosen_j)
             pairs.append({
+                "prompt": DPO_PROMPT,
                 "chosen": high_texts[i],
                 "rejected": low_texts[chosen_j],
                 "source": "enron",
@@ -90,16 +93,17 @@ def construct_politeness_dpo_pairs(cfg, seed: int = 42) -> Dataset:
 
 
 def _construct_intel_pairs() -> list[dict]:
-    """Pair Intel Polite Guard "Polite" with "Impolite" examples."""
+    """Pair Intel Polite Guard "polite" with "impolite" examples."""
     ds = load_dataset("Intel/polite-guard", split="train")
-    polite = [row["text"] for row in ds if row["label"] == "Polite"]
-    impolite = [row["text"] for row in ds if row["label"] == "Impolite"]
+    polite = [row["text"] for row in ds if row["label"] == "polite"]
+    impolite = [row["text"] for row in ds if row["label"] == "impolite"]
 
     # Simple 1:1 pairing (take the shorter list length)
     n = min(len(polite), len(impolite))
     pairs = []
     for i in range(n):
         pairs.append({
+            "prompt": DPO_PROMPT,
             "chosen": polite[i],
             "rejected": impolite[i],
             "source": "intel",
